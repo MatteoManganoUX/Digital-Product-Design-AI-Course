@@ -46,7 +46,7 @@ The project is its own folder or repository. The prototype code sits at the root
   data/               mock JSON, one file per data source
 ```
 
-ASSUMPTION: the course fixes `research/`, `spec/`, `direction/`, `test/`, `components/`, `styles/tokens.css`, `data/`, `AGENTS.md`, `DESIGN.md` and `brief.md`. The folders `synthesis/`, `ideation/`, `reviews/` and `handoff/`, and the files `PROJECT.md`, `CHANGELOG.md` at the root, `spec/spec.md`, `spec/verification.md` and `handoff/HANDOFF.md`, are names chosen for these skills.
+ASSUMPTION: the course fixes `research/`, `spec/`, `direction/`, `test/`, `components/`, `styles/tokens.css`, `data/`, `AGENTS.md`, `DESIGN.md`, `CHANGELOG.md` and `brief.md`. The folders `synthesis/`, `ideation/`, `reviews/` and `handoff/`, and the files `PROJECT.md`, `spec/spec.md`, `spec/verification.md` and `handoff/HANDOFF.md`, are names chosen for these skills.
 
 ## File naming
 
