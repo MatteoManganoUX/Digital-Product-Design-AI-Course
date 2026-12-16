@@ -52,7 +52,6 @@ skills/           Claude skills that guide a project through the method, one per
 .claude-plugin/   makes the repo installable as a Claude Code plugin
 wiki/             the course website
   examples/       example prompts and research files, per lesson
-  dist/           a ready-to-upload copy of the website
   design.md       the interface design language
 ```
 
@@ -150,7 +149,7 @@ Each deck from lesson 04 on started as a specification (`lesson-NN.spec.md`): th
 
 The wiki is published with GitHub Pages straight from `main`: every push updates [the site](https://alberto-andreetto.github.io/Digital-Product-Design-AI-Course/). The root `index.html` sends visitors to `wiki/`, and `.nojekyll` makes GitHub serve the files as they are.
 
-To host it elsewhere, `wiki/dist/` is a self-contained copy: upload its contents to any static host, such as Netlify. See `wiki/dist/README.md`. Keep it in sync with `wiki/` when you change the wiki.
+To host it elsewhere, upload the `wiki/` and `deck/` folders side by side to any static host, such as Netlify: the wiki links to the slides as `../deck/`.
 
 ## Credits
 
