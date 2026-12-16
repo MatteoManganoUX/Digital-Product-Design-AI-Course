@@ -1,6 +1,6 @@
 ---
 name: design-project
-description: Starts and runs an end-to-end digital product design project with the Spec Driven Design method. It creates the project folder and PROJECT.md, tracks the phase the student is in, routes to the right phase skill and enforces an approval gate after every phase. Use when someone says "I want to design an app that…", "start a new design project", "where am I in my project?", "what's next?" or "continue my project".
+description: Starts, resumes and steers an end-to-end digital product design project with the Spec Driven Design method. It creates the project folder, brief.md and PROJECT.md, tracks the current phase, routes to the right sdd- phase skill and enforces an approval gate after every phase. Use it whenever a student wants to design a product or feature from scratch, even if they only name a theme ("I want to design an app that helps people reduce food waste") or never mention the method, and whenever they ask "where am I in my project?", "what is next?" or "continue my project".
 ---
 
 # Design project

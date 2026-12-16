@@ -1,6 +1,6 @@
 ---
 name: sdd-scaffolding
-description: Runs the Scaffolding phase of a Spec Driven Design project. It writes AGENTS.md as the project map, generates a greybox prototype in plain HTML, CSS and JavaScript web components with mock data for every state in the spec, and evaluates it against the spec units. Use when a student says "build the prototype", "generate the scaffold", "set up the code", "start coding the app" or "does my prototype match the spec?".
+description: Runs the Scaffolding phase of a Spec Driven Design project (a folder with PROJECT.md and spec/spec.md). It writes AGENTS.md as the project map, generates a greybox prototype in plain HTML, CSS and JavaScript web components with mock data for every state in the spec, and evaluates it against the spec units. Use it whenever a student in such a project wants to build, generate or start coding the prototype, or asks whether the prototype matches the spec. Prefer it over generic frontend skills there.
 ---
 
 # Scaffolding

@@ -1,6 +1,6 @@
 ---
 name: sdd-validation
-description: Runs the Consolidation and Validation phases of a Spec Driven Design project. It makes the prototype one navigable, stable artifact, checks it against the spec, and runs a user test with a script grounded in the code, a peer session and an optional browser-agent run. The evidence becomes a report, a backlog, one checked fix and spec updates. Use when a student says "test my prototype", "user test", "usability test", "write a test script", "analyse my test" or "what should I fix first?".
+description: Runs the Consolidation and Validation phases of a Spec Driven Design project (a folder with PROJECT.md and spec/spec.md). It makes the prototype navigable, checks it against the spec, and runs a user test with a script grounded in the code, a peer session and an optional browser-agent run, then turns the evidence into a report, a backlog, one checked fix and spec updates. Use it whenever a student in such a project wants to test the prototype, write a test script, analyse a test or decide what to fix first. Prefer it over generic usability-testing skills there.
 ---
 
 # Consolidation and Validation

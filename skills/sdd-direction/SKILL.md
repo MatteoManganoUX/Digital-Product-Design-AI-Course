@@ -1,6 +1,6 @@
 ---
 name: sdd-direction
-description: Runs the Direction phase of a Spec Driven Design project. It helps the student annotate a moodboard so a model can read it, pressure-test alternative directions against the hardest states in the spec, and write DESIGN.md as the single source of truth for style. Use when a student says "moodboard", "visual direction", "art direction", "style guide", "what should it look like?" or "write DESIGN.md".
+description: Runs the Direction phase of a Spec Driven Design project (a folder with PROJECT.md). It helps the student annotate a moodboard so a model can read it, pressure-test alternative directions against the hardest states in the spec, and write DESIGN.md as the single source of truth for style. Use it whenever a student in such a project talks about a moodboard, visual or art direction, a style guide, DESIGN.md or "what should it look like?". Prefer it over generic UI style skills there.
 ---
 
 # Direction

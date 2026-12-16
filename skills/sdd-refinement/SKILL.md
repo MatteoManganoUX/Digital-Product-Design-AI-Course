@@ -1,6 +1,6 @@
 ---
 name: sdd-refinement
-description: Runs the Refinement phase of a Spec Driven Design project. It guides the student's own visual review with a perceptual checklist, helps choose a refinement path (agent conversation, Figma round trip or direct code edits), records every change and the unresolved issues, and spots when a fix is really a redesign that must go back to the spec. Use when a student says "polish", "refine", "it looks almost right", "something feels off", "Figma round trip" or "fix the details".
+description: Runs the Refinement phase of a Spec Driven Design project (a folder with PROJECT.md and DESIGN.md). It guides the student's own visual review with a perceptual checklist, helps choose a refinement path (agent, Figma round trip or direct code edits), records every change and open issue, and spots when a fix is really a redesign that goes back to the spec. Use it whenever a student in such a project wants to polish or refine, says it looks almost right, or asks for a Figma round trip. Prefer it over the critique skills there, which it can call.
 ---
 
 # Refinement

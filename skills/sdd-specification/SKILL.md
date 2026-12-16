@@ -1,6 +1,6 @@
 ---
 name: sdd-specification
-description: Runs the Specification phase of a Spec Driven Design project. It turns the concept and its user stories into a functional specification of one unit per behaviour (actor, action, response, conditions, state changes and source), stress-tests it, and keeps it updated when later phases send changes back. Use when a student says "write the spec", "turn this into requirements", "define the behaviour", "check my spec" or "update the spec".
+description: Runs the Specification phase of a Spec Driven Design project (a folder with PROJECT.md). It turns the concept and its user stories into a functional spec of one unit per behaviour (actor, action, response, conditions, state changes and source), stress-tests every unit, and applies later changes sent back by other phases. Use it whenever a student in such a project wants to write, check or update the spec or the requirements. For specs of software outside a design project, do not use it.
 ---
 
 # Specification

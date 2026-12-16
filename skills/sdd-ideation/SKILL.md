@@ -1,6 +1,6 @@
 ---
 name: sdd-ideation
-description: Runs the Ideation step of a Spec Driven Design project. It moves from user stories to How-Might-We questions, a by-hand and AI-assisted concept range, clusters, prioritisation and a concept document with a reduced feature set ready for specification. Use when a student says "brainstorm ideas", "how might we…", "generate concepts", "which concept should I pick?", "prioritise features" or "reduce the scope".
+description: Runs the Ideation step of a Spec Driven Design project (a folder with PROJECT.md), between Synthesis and Specification. It moves from user stories to How-Might-We questions, a by-hand and AI-assisted concept range, clusters, marks on three axes and a concept document with a reduced feature set. Use it whenever a student in such a project wants to brainstorm, write "how might we" questions, generate or compare concepts, pick a concept, prioritise features or reduce the scope.
 ---
 
 # Ideation

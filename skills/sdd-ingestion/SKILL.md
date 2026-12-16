@@ -1,6 +1,6 @@
 ---
 name: sdd-ingestion
-description: Runs the Ingestion phase of a Spec Driven Design project. It helps the student write a research plan, structure interviews, observations and desk research as markdown notes with the same metadata, and build a research knowledge base with an index. Use when a student says "plan my research", "I did an interview", "add this transcript", "do desk research on…" or "organise my research notes".
+description: Runs the Ingestion phase of a Spec Driven Design project (a folder with PROJECT.md). It helps the student write the research plan, turn interviews, observations and desk research into markdown notes with the same metadata, keep transcripts verbatim and build an indexed research base. Use it whenever a student in such a project plans research, brings back an interview or transcript, asks for desk research or wants to organise research notes. Outside a design project, answer research questions normally.
 ---
 
 # Ingestion

@@ -1,6 +1,6 @@
 ---
 name: sdd-synthesis
-description: Runs the Synthesis phase of a Spec Driven Design project. It turns the research notes into three traceable tables (touchpoints, features and user stories), with every row citing a note and a quote. Use when a student says "synthesise my research", "find the patterns", "find the touchpoints", "what features do I need?" or "write user stories".
+description: Runs the Synthesis phase of a Spec Driven Design project (a folder with PROJECT.md). It turns the research notes into three traceable tables, touchpoints, features and user stories, with every row citing a note and a quote, and the by-hand list compared with the agent list. Use it whenever a student in such a project says "synthesise my research", "find the patterns", "find the touchpoints", "what features do I need?" or "write user stories", even if they only ask what the research means.
 ---
 
 # Synthesis

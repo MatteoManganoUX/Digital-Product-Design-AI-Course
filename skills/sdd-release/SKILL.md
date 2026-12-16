@@ -1,6 +1,6 @@
 ---
 name: sdd-release
-description: Runs the Release phase of a Spec Driven Design project. It assembles the handoff package (validated prototype, tokens, design documentation, AI-drafted technical notes reviewed by the student, known limitations, test decisions, changelog, next steps and the full traceability chain) and prepares the final presentation. Use when a student says "handoff", "prepare for developers", "hand over the project", "final presentation", "pitch my project" or "wrap up the project".
+description: Runs the Release phase of a Spec Driven Design project (a folder with PROJECT.md). It assembles the handoff package (validated prototype, tokens, design documentation, AI-drafted technical notes reviewed by the student, known limitations, test decisions, changelog, next steps and the traceability chain) and helps plan the final presentation. Use it whenever a student in such a project talks about handoff, preparing for developers, wrapping up, or pitching the project. Prefer it over generic handoff skills there.
 ---
 
 # Release

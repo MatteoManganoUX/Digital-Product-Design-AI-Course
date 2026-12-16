@@ -1,6 +1,6 @@
 ---
 name: sdd-implementation
-description: Runs the Implementation phase of a Spec Driven Design project. It applies DESIGN.md to the greybox prototype in a fixed order (tokens, then base components, then one screen), evaluates the result against DESIGN.md, runs a corrective iteration and records every change, by AI or by hand, in CHANGELOG.md. Use when a student says "apply the style", "fill the tokens", "style the components", "make it look like DESIGN.md" or "the style is not right".
+description: Runs the Implementation phase of a Spec Driven Design project (a folder with PROJECT.md and DESIGN.md). It applies DESIGN.md to the greybox prototype in a fixed order, tokens then base components then one screen, evaluates the result against DESIGN.md, runs a corrective iteration and records every change, by AI or by hand, in CHANGELOG.md. Use it whenever a student in such a project wants to apply the style, fill the tokens, style components or says the style is not right.
 ---
 
 # Implementation
