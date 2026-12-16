@@ -1,0 +1,52 @@
+<title>Template — slide-list</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300;0,400;0,600;0,700;0,800;1,400&display=swap">
+<link rel="stylesheet" href="../styles.css">
+
+<!--
+  ┌─────────────────────────────────────────────────────────┐
+  │ slide-list                                              │
+  │ Heading + ruled arrow list. Main content workhorse.     │
+  │ Two variants: light (white bg) and dark (black bg).     │
+  ├─────────────────────────────────────────────────────────┤
+  │ Attributes                                              │
+  │   variant   "light" (default) | "dark"                  │
+  │   label     eyebrow above the heading                   │
+  │                                                         │
+  │ Slots                                                   │
+  │   title     heading — use <span class="light"> for      │
+  │             weight contrast                             │
+  │                                                         │
+  │ Children: <li> elements                                 │
+  │   Use <strong> for the bold lead in each item.          │
+  │   5 items fills the slide comfortably; 6 is tight.      │
+  └─────────────────────────────────────────────────────────┘
+-->
+
+<div class="deck">
+
+  <!-- LIGHT variant — slide 1 -->
+  <slide-list label="01 — Welcome" columns="2">
+    <span slot="title">How the <span class="light">course works</span></span>
+    <li><strong>11 weekly lessons.</strong> Each covers one stage of the design process — from research ingestion to release. Sessions are not independent lectures; they build a continuous method.</li>
+    <li><strong>One individual project.</strong> You choose a brief today and work on it for the entire course. Every deliverable connects to the same project.</li>
+    <li><strong>Show, then do.</strong> Each session introduces a concept, demonstrates it live, then assigns a task you submit before the next session.</li>
+    <li><strong>Everything lives in a repository.</strong> Deliverables are files, not slides. Traceable from first commit to last — that traceability is part of the grade.</li>
+    <li><strong>Feedback is on the artifact.</strong> Not on what you intended. Not on your effort. On what you shipped.</li>
+  </slide-list>
+
+  <!-- DARK variant — slide 2 (→ arrow to navigate) -->
+  <slide-list variant="dark" label="03 — AI and Design">
+    <span slot="title">What remains <span class="light">human</span></span>
+    <li><strong>User understanding.</strong> The model has never met your user. It has no access to the specific cultural, emotional, and contextual knowledge that makes a design work for a real person.</li>
+    <li><strong>Taste and judgment.</strong> Evaluating whether a solution is right — not just plausible — requires a sensibility that is not encoded in training data.</li>
+    <li><strong>Ethical responsibility.</strong> AI reproduces patterns. It does not identify when a pattern causes harm. That responsibility does not transfer to the tool.</li>
+    <li><strong>Research.</strong> Primary research — interviews, observation, testing — cannot be delegated. AI can synthesise; it cannot collect.</li>
+    <li><strong>The question itself.</strong> Knowing what problem to solve, for whom, under what constraints — that is design work. AI answers questions; it does not ask them.</li>
+  </slide-list>
+
+</div>
+
+<script src="../deck.config.js"></script>
+<script src="../deck.js"></script>

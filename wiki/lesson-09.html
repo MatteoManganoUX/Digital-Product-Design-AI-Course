@@ -1,0 +1,104 @@
+<meta charset="utf-8">
+<title>Lesson 09 — Implementation</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300;0,400;0,600;0,700;0,800;1,400&display=swap">
+<link rel="stylesheet" href="wiki.css">
+
+<main>
+  <span class="eyebrow">Lesson 09 · 3 hours</span>
+  <h1>Implementation<span class="light">.</span></h1>
+
+  <p class="lede">
+    <strong>The direction document becomes valuable only when it is translated into consistent tokens,
+    components and repeatable implementation decisions</strong> — tonight DESIGN.md reaches the scaffold.
+    Tokens first, then base components, then one screen; each step checked against the document, corrected,
+    and written down — without giving up the control you had in Figma.
+  </p>
+
+  <h2>What you walked out <span class="light">with.</span></h2>
+  <ul class="list">
+    <li><span class="li-text"><strong>The phase, framed</strong> — same structure, new surface: components, files, data and logic stay as they are; colour, typography, spacing, density, motion and states change. The style lands in tokens.css first, then in each component's CSS — never in the markup or the logic.</span></li>
+    <li><span class="li-text"><strong>A way to prompt</strong> — from the inside out: tokens, then base components, then screens, with a check after each step. Every prompt with a clear scope: the DESIGN.md section, the files that may change, the properties, what stays hands off, and a report of what changed.</span></li>
+    <li><span class="li-text"><strong>A consistent system</strong> — a component can be right on its own and wrong next to the others. Design tokens as CSS custom properties: raw values and roles, components that use only the roles, and a quick search for <code>#</code> and <code>px</code> to find what slipped through.</span></li>
+    <li><span class="li-text"><strong>The prompt → evaluate → correct cycle</strong> — the first iteration is close, not exact. Evaluate on three levels — the rule, the system, the states — name each gap precisely: where, what it is, what it should be, which rule. A precise evaluation makes the next prompt precise.</span></li>
+    <li><span class="li-text"><strong>When to go by hand</strong> — one value, faster to type than to describe, risk of side effects: edit the CSS yourself. A pattern across many files: prompt. A rule that doesn't work: fix DESIGN.md first. And a CHANGELOG that marks every change as AI or by hand.</span></li>
+    <li><span class="li-text"><strong>A defined homework task</strong> — style the whole prototype through tokens, evaluate it and run a second corrective iteration, complete the CHANGELOG and update DESIGN.md where a rule turned out unclear.</span></li>
+  </ul>
+
+  <h2>The <span class="light">slides.</span></h2>
+  <p>
+    The full deck from the session — same structure and new surface, what the style touches, the order of
+    work, a prompt with a clear scope, one prompt two ways, right alone and wrong together, tokens, where the
+    differences hide, the cycle, naming the gap, evaluating on three levels, AI or by hand, three cases and
+    three paths, keeping a record, and the guided exercise.
+  </p>
+  <p style="margin-top:28px">
+    <a class="btn btn-primary" href="../deck/lesson-09.html" target="_blank" rel="noopener">Open the slides</a>
+  </p>
+  <p class="note">
+    The deck opens full screen in a new tab and scales to your window. Navigate with the arrow keys, the
+    on-screen arrows, or the slide selector in the bottom bar.
+  </p>
+
+  <h2>Session <span class="light">schedule.</span></h2>
+  <div class="kv"><span class="k">30 min</span><span class="v">From scaffold to interface — same structure, new surface; what the style touches</span></div>
+  <div class="kv"><span class="k">30 min</span><span class="v">Prompting for implementation — from the inside out; the order of work; a prompt with a clear scope; one prompt, two ways</span></div>
+  <div class="kv"><span class="k">30 min</span><span class="v">Component consistency — right alone, wrong together; tokens: one name, one value; where the differences hide</span></div>
+  <div class="kv"><span class="k">30 min</span><span class="v">Prompt → evaluate → correct — one cycle, repeated; name the gap precisely; evaluate on three levels</span></div>
+  <div class="kv"><span class="k">30 min</span><span class="v">Manual intervention — AI or by hand: three questions; three cases, three paths; keep a record</span></div>
+  <div class="kv"><span class="k">25 min</span><span class="v">Hands-on — the guided exercise: tokens, components, screen, evaluate and correct, record</span></div>
+  <div class="kv"><span class="k">5 min</span><span class="v">Wrap-up — one source, consistent, traceable: what good looks like tonight, homework</span></div>
+  <div class="kv"><span class="k">Homework</span><span class="v">A — style the whole prototype: tokens first, then every base component, then every screen — no raw values inside the components · B — evaluate it against DESIGN.md on three levels — rule, system, states — run a second corrective iteration and list what is still off · C — complete the CHANGELOG, marking every change as AI or by hand, and update DESIGN.md wherever a rule turned out unclear</span></div>
+
+  <h2>The <span class="light">examples.</span></h2>
+  <p>
+    Three example prompts — one for each move of the guided exercise: fill the tokens, style the components
+    and a screen, evaluate and correct. The model applies, checks and records; the judgement on what is
+    right stays yours. Adapt them to your own project; the anchor is the lesson, the wording is yours.
+  </p>
+  <ul class="list">
+    <li><span class="li-text"><strong>prompt-01-tokens.md</strong> — fill tokens.css from DESIGN.md: raw values and roles, the greybox names kept, a section reference on every token, "TO DECIDE" instead of invented values — one file only. <a href="examples/lesson-09/prompt-01-tokens.md" download>Download</a></span></li>
+    <li><span class="li-text"><strong>prompt-02-components.md</strong> — style one base component at a time, then compose one screen: named DESIGN.md sections, tokens only, stop when a token is missing, every state in the mock data. <a href="examples/lesson-09/prompt-02-components.md" download>Download</a></span></li>
+    <li><span class="li-text"><strong>prompt-03-evaluate.md</strong> — evaluate without changing anything, on three levels; sort the gaps into by hand, by prompt and back to the doc; correct only what you kept; record it all in a CHANGELOG. <a href="examples/lesson-09/prompt-03-evaluate.md" download>Download</a></span></li>
+  </ul>
+
+  <h2>Where to go <span class="light">next.</span></h2>
+  <div class="cards two" style="margin-top:24px">
+    <div class="card">
+      <span class="tag">Next lesson</span>
+      <h3>Refinement</h3>
+      <p>From almost right to right: reviewing the interface, three refinement paths — agent, Figma, code — and telling refinement from redesign. Bring the styled prototype, the CHANGELOG and the list of open issues.</p>
+      <a class="card-link" href="lesson-10.html">Open the lesson</a>
+    </div>
+  </div>
+
+  <h2>Bibliography<span class="light">.</span></h2>
+  <p>Further reading on the topics covered in this session — design tokens, CSS custom properties, consistent component systems, and working with an agent on code.</p>
+
+  <span class="tag">Tokens and CSS</span>
+  <ul class="list">
+    <li><span class="li-text"><strong>Using CSS custom properties</strong> — MDN: how variables are defined, inherited and used with <code>var()</code> — everything tokens.css relies on. <a href="https://developer.mozilla.org/en-US/docs/Web/CSS/Using_CSS_custom_properties" target="_blank" rel="noopener">developer.mozilla.org — CSS custom properties</a></span></li>
+    <li><span class="li-text"><strong>Design tokens</strong> — the W3C Design Tokens Community Group: the shared format for colour, type and space, and the idea of tokens that point to other tokens. <a href="https://www.designtokens.org" target="_blank" rel="noopener">designtokens.org</a></span></li>
+    <li><span class="li-text"><strong>Material Design 3 — Design tokens</strong> — Google: reference tokens and system tokens, the same split as raw values and roles. <a href="https://m3.material.io/foundations/design-tokens/overview" target="_blank" rel="noopener">m3.material.io — Design tokens</a></span></li>
+  </ul>
+
+  <span class="tag">Consistent systems</span>
+  <ul class="list">
+    <li><span class="li-text"><strong>Every Layout</strong> — Heydon Pickering and Andy Bell: layouts built from a few spacing and sizing rules instead of one-off values — the habit tokens make possible. <a href="https://every-layout.dev" target="_blank" rel="noopener">every-layout.dev</a></span></li>
+    <li><span class="li-text"><strong>Atomic Design</strong> — Brad Frost: building interfaces from small parts to whole pages — the same inside-out order as tonight's work. <a href="https://atomicdesign.bradfrost.com" target="_blank" rel="noopener">atomicdesign.bradfrost.com</a></span></li>
+  </ul>
+
+  <span class="tag">Working with the agent</span>
+  <ul class="list">
+    <li><span class="li-text"><strong>Claude Code best practices</strong> — Anthropic: small scoped tasks, checking after each step, and committing often — the prompt → evaluate → correct cycle in practice. <a href="https://www.anthropic.com/engineering/claude-code-best-practices" target="_blank" rel="noopener">anthropic.com — Claude Code best practices</a></span></li>
+    <li><span class="li-text"><strong>Keep a Changelog</strong> — a simple convention for writing down what changed and why, readable by people and by models. <a href="https://keepachangelog.com" target="_blank" rel="noopener">keepachangelog.com</a></span></li>
+  </ul>
+
+  <span class="tag">The course method</span>
+  <ul class="list">
+    <li><span class="li-text"><strong>Spec Driven Design — From logic to style</strong> — Edoardo Torda, one of your teachers. The article this lesson is built on: Direction, Implementation and Refinement, and applying style without losing control. <a href="https://medium.com/@edoardotorda" target="_blank" rel="noopener">medium.com/@edoardotorda</a></span></li>
+  </ul>
+</main>
+
+<script src="app.js"></script>

@@ -1,0 +1,43 @@
+<title>Template — slide-agenda</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300;0,400;0,600;0,700;0,800;1,400&display=swap">
+<link rel="stylesheet" href="../styles.css">
+
+<!--
+  ┌─────────────────────────────────────────────────────────┐
+  │ slide-agenda                                            │
+  │ Session outline, always white bg, two-column grid.      │
+  ├─────────────────────────────────────────────────────────┤
+  │ Attributes                                              │
+  │   title   heading (default: "Today.")                   │
+  │                                                         │
+  │ Children: <ag-item> one per row                         │
+  │   num     short number / range e.g. "01" or "05–06"     │
+  │   label   bold topic name                               │
+  │   desc    subtitle after em dash                        │
+  │                                                         │
+  │ Grid is always two columns; items fill left col first,  │
+  │ then right col. Leave a blank <ag-item> to keep parity. │
+  └─────────────────────────────────────────────────────────┘
+-->
+
+  <div class="deck">
+  <slide-agenda title="Today.">
+    <ag-item num="01"    label="Welcome"           desc="Course structure &amp; workflow"></ag-item>
+    <ag-item num="02"    label="What is an LLM?"   desc="Token prediction &amp; limits"></ag-item>
+    <ag-item num="03"    label="AI and Design"     desc="Convergence; what stays human"></ag-item>
+    <ag-item num="04"    label="AI Ecosystem"      desc="Local vs cloud, cost, privacy"></ag-item>
+    <ag-item num="05–06" label="Connected AI"      desc="MCP, RAG, knowledge bases"></ag-item>
+    <ag-item num=""      label=""                  desc=""></ag-item>
+    <ag-item num="07"    label="Method"            desc="Tool independence &amp; personal tools"></ag-item>
+    <ag-item num="08"    label="Demonstration"     desc="Research → spec → prototype"></ag-item>
+    <ag-item num="09"    label="Technical setup"   desc="GitHub, IDE, AI agent"></ag-item>
+    <ag-item num="10"    label="Technical setup"   desc="Repo, first files &amp; commit"></ag-item>
+    <ag-item num="11"    label="Brief presentation" desc="Context &amp; challenges"></ag-item>
+    <ag-item num="12"    label="Project framing"   desc="First artifact &amp; homework"></ag-item>
+  </slide-agenda>
+</div>
+
+<script src="../deck.config.js"></script>
+<script src="../deck.js"></script>

@@ -1,0 +1,43 @@
+<title>Template — slide-section</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300;0,400;0,600;0,700;0,800;1,400&display=swap">
+<link rel="stylesheet" href="../styles.css">
+
+<!--
+  ┌─────────────────────────────────────────────────────────┐
+  │ slide-section                                           │
+  │ Topic separator between content groups.                 │
+  │ Two variants: dark (default) and light.                 │
+  ├─────────────────────────────────────────────────────────┤
+  │ Attributes                                              │
+  │   variant    "dark" (default) | "light"                 │
+  │   label      eyebrow e.g. "Section 02"                  │
+  │                                                         │
+  │ Slots                                                   │
+  │   title      big heading — use <span class="light">     │
+  │              for weight contrast within the line        │
+  │   desc       body paragraph (shown below title)         │
+  │   desc-right second column (light variant only)         │
+  └─────────────────────────────────────────────────────────┘
+-->
+
+<div class="deck">
+
+  <!-- DARK variant — slide 1 -->
+  <slide-section label="Section 01">
+    <span slot="title">Welcome.</span>
+    <span slot="desc">Course structure, end-to-end workflow, and the individual project model. What you will build, how you will build it, and what gets reviewed.</span>
+  </slide-section>
+
+  <!-- LIGHT variant — slide 2 (→ arrow to navigate) -->
+  <slide-section variant="light" label="Section 02">
+    <span slot="title">What is <span class="light">an LLM?</span></span>
+    <span slot="desc">How large language models work at a conceptual level: training on text, token prediction, context limits, and why they fail the way they do.</span>
+    <span slot="desc-right">Goal: shared vocabulary to talk about the tools with precision, not a computer science lecture.</span>
+  </slide-section>
+
+</div>
+
+<script src="../deck.config.js"></script>
+<script src="../deck.js"></script>

@@ -1,0 +1,332 @@
+<meta charset="utf-8">
+<title>Lesson 08 — Direction</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300;0,400;0,600;0,700;0,800;1,400&display=swap">
+<link rel="stylesheet" href="styles.css">
+
+<div class="deck">
+
+  <!-- 01 · COVER ──────────────────────────────────────────── -->
+  <slide-cover
+    lesson="Lesson 08"
+    bottom-text="Direction — From a prototype that works to a product with its own style.">
+    <span slot="headline">
+      <span class="light">Digital Product Design</span>
+      in the AI Era
+    </span>
+  </slide-cover>
+
+  <!-- 02 · AGENDA ───────────────────────────────────────── -->
+  <slide-agenda title="Tonight.">
+    <ag-item num="30 min" label="From function to direction" desc="What art direction is, and why we decide before we style"></ag-item>
+    <ag-item num="30 min" label="Building a moodboard"       desc="Choosing references with a clear criterion"></ag-item>
+    <ag-item num="30 min" label="Annotating references"      desc="Describing each image so a model can use it"></ag-item>
+    <ag-item num="30 min" label="The direction document"     desc="DESIGN.md — style rules a model can follow"></ag-item>
+    <ag-item num="30 min" label="AI as a thinking tool"      desc="Use it to compare options — then choose yourself"></ag-item>
+    <ag-item num="25 min" label="Hands-on"                   desc="Moodboard, selection, first draft of DESIGN.md"></ag-item>
+    <ag-item num="5 min" label="Wrap-up"                    desc="What a good result looks like, homework"></ag-item>
+    <ag-item></ag-item>
+  </slide-agenda>
+
+  <!-- 03 · THE PRINCIPLE ──────────────────────────────────── -->
+  <slide-statement label="08 — Direction" source="Central principle">
+    <span slot="quote">
+      <span class="light" style="display:block;margin:0">Design direction turns personal taste into clear, written guidance</span>
+      that both people and AI can understand and apply.
+    </span>
+  </slide-statement>
+
+  <!-- ═══════════════════════════════════════════════════════ -->
+  <!--  BLOCK 01 — FROM FUNCTION TO DIRECTION                   -->
+  <!-- ═══════════════════════════════════════════════════════ -->
+
+  <!-- 04 · SECTION: WHERE YOU ARE ─────────────────────────── -->
+  <slide-section label="Section 01">
+    <span slot="title">Where you <span class="light">are.</span></span>
+    <span slot="desc">Last week you built the scaffold: every screen in the spec is clickable, every state can be reached — and everything is grey. It works, but it has no visual style yet. Tonight you decide that style. Next week you apply it.</span>
+  </slide-section>
+
+  <!-- 05 · IT WORKS, NO STYLE YET ─────────────────────────── -->
+  <slide-split label="01 — From function to direction">
+    <span slot="left-title">
+      It works.
+      <span class="light">It has no style yet.</span>
+    </span>
+    <kv-row key="The scaffold">Shows what the product does — screens, flows, states. <strong>It behaves the way the spec says.</strong></kv-row>
+    <kv-row key="What's missing">How it looks and feels. <strong>The grey was intentional: a placeholder, not the design.</strong></kv-row>
+    <kv-row key="Direction">The phase where you <strong>decide the style before you apply it</strong> — in words and rules, not in pixels.</kv-row>
+    <kv-row key="Three steps">Direction decides, Implementation applies, Refinement adjusts. <strong>Tonight is only step one.</strong></kv-row>
+    <kv-row key="Tonight's output">A moodboard of selected, annotated references — and <strong>a written document that describes the style</strong>.</kv-row>
+  </slide-split>
+
+  <!-- 06 · LOOK AND BEHAVIOUR ─────────────────────────────── -->
+  <slide-split label="01 — From function to direction">
+    <span slot="left-title">
+      Art direction:
+      <span class="light">look and behaviour.</span>
+    </span>
+    <kv-row key="Look">Colours, typography, images, layout — <strong>how the product looks</strong>.</kv-row>
+    <kv-row key="Behaviour">How much fits on a screen, animations, feedback, the tone of the text — <strong>how the product feels to use</strong>.</kv-row>
+    <kv-row key="Same as always">Choosing a style works the same way as in traditional design. <strong>AI doesn't change that part.</strong></kv-row>
+    <kv-row key="What's new">After you collect the references, <strong>you write them down so a model can read and apply them</strong>.</kv-row>
+  </slide-split>
+
+  <!-- ═══════════════════════════════════════════════════════ -->
+  <!--  BLOCK 02 — BUILDING A MOODBOARD                         -->
+  <!-- ═══════════════════════════════════════════════════════ -->
+
+  <!-- 07 · SECTION: CURATE ────────────────────────────────── -->
+  <slide-section variant="light" label="Theory — The moodboard">
+    <span slot="title">Curate, <span class="light">don't collect.</span></span>
+    <span slot="desc">You start the usual way: collect references — screens, patterns, styles — that match the tone you want. Pinterest, Are.na, a Figma page, a folder of screenshots: the tool matters less than how carefully you choose.</span>
+    <span slot="desc-right">Not every reference you like should shape the product. Narrowing the selection to the few that really matter is already a design decision.</span>
+  </slide-section>
+
+  <!-- 08 · WHERE REFERENCES COME FROM ─────────────────────── -->
+  <slide-split label="02 — Building a moodboard">
+    <span slot="left-title">
+      Where references
+      <span class="light">come from.</span>
+    </span>
+    <kv-row key="The tool">Pinterest, Are.na, a Figma page, a shared folder. <strong>Pick one and keep everything there</strong> — the team must be able to see it.</kv-row>
+    <kv-row key="Same category">Other transit and travel apps. <strong>Good for common patterns, risky for identity</strong> — copy them and you look like everyone else.</kv-row>
+    <kv-row key="Other categories">A weather app, a banking app, a news site. <strong>Different products, same need: show important information fast.</strong></kv-row>
+    <kv-row key="Counter-references">Examples of what the product must <em>not</em> look like. <strong>Two or three make the direction clearer</strong> than ten more positive ones.</kv-row>
+    <kv-row key="The rule">Save nothing without a reason. <strong>If you can't say why you saved it, you won't know what to take from it.</strong></kv-row>
+  </slide-split>
+
+  <!-- 09 · FROM TWENTY TO SEVEN ───────────────────────────── -->
+  <slide-flow label="02 — Building a moodboard">
+    <span slot="title">From twenty <span style="font-weight:300">to seven.</span></span>
+    <flow-step num="01" name="Collect" label="15–20">Start wide: same category, other categories, a few counter-references. Write one line on why you saved each.</flow-step>
+    <flow-step num="02" name="Group"   label="Clusters">Put them side by side. Which ones solve the same problem? Which ones go in opposite directions?</flow-step>
+    <flow-step num="03" name="Cut"     label="6–8">Keep the ones that share the same style. Drop the ones you like but that would suit a different product.</flow-step>
+    <flow-step num="04" name="Name"    label="Direction">Say in one sentence what the remaining ones have in common. If you can't, keep cutting.</flow-step>
+  </slide-flow>
+
+  <!-- 10 · THREE QUESTIONS ────────────────────────────────── -->
+  <slide-3col label="02 — Building a moodboard" variant="dark">
+    <span slot="title">Three questions, <span class="light">not moods.</span></span>
+    <col-item tag="Density">
+      <h3>How much per screen</h3>
+      <p>A lot of information close together, or a few elements with plenty of white space?</p>
+    </col-item>
+    <col-item tag="Hierarchy">
+      <h3>What comes first</h3>
+      <p>One element that clearly dominates each screen, or everything at a similar weight?</p>
+    </col-item>
+    <col-item tag="Tone">
+      <h3>How it feels</h3>
+      <p>Neutral or warm? Serious or playful? Firm or friendly? Every selected reference should give the same answer.</p>
+    </col-item>
+  </slide-3col>
+
+  <!-- ═══════════════════════════════════════════════════════ -->
+  <!--  BLOCK 03 — ANNOTATING REFERENCES                        -->
+  <!-- ═══════════════════════════════════════════════════════ -->
+
+  <!-- 11 · SECTION: MAKE IT READABLE ──────────────────────── -->
+  <slide-section label="Theory — Annotation">
+    <span slot="title">Make it <span class="light">readable.</span></span>
+    <span slot="desc">An image tells you a lot. It tells a model very little — especially weeks later, when it has to apply the style. So every reference needs a short note: what you noticed and what the product should take from it. The notes are what make the moodboard usable by a model, not only by you.</span>
+  </slide-section>
+
+  <!-- 12 · WHAT THE MODEL SEES, WHY YOU SAVED IT ──────────── -->
+  <slide-split label="03 — Annotating references">
+    <span slot="left-title">
+      What the model sees,
+      <span class="light">why you saved it.</span>
+    </span>
+    <kv-row key="The model">A vision model — an AI that reads images — describes the reference: <strong>layout, colours, type, density, in seconds</strong>.</kv-row>
+    <kv-row key="Its limit">It describes what is there — <strong>not why that detail mattered to you</strong>.</kv-row>
+    <kv-row key="Your note">One or two lines only you can write. <strong>That's where your judgement is kept.</strong></kv-row>
+    <kv-row key="Together">The model's description gives detail, your note gives intent. <strong>You need both.</strong></kv-row>
+    <kv-row key="The tool">Claude, ChatGPT, Gemini or a local model all work. <strong>Send images in batches and watch the usage costs.</strong></kv-row>
+  </slide-split>
+
+  <!-- 13 · WHAT GOES IN AN ANNOTATION ─────────────────────── -->
+  <slide-list label="03 — Annotating references" columns="2">
+    <span slot="title">What goes in <span class="light">an annotation.</span></span>
+    <li><strong>Source</strong> Where it comes from: link, app name, date.</li>
+    <li><strong>Description</strong> What is in the image — the model's text, checked and shortened by you.</li>
+    <li><strong>What stands out</strong> The specific detail that made you save it.</li>
+    <li><strong>What to take</strong> The part that should end up in the product — and in which screen or component.</li>
+    <li><strong>What to leave</strong> What the reference has that the product must not copy.</li>
+    <li><strong>Question</strong> Which of the three it helps answer: density, hierarchy or tone.</li>
+  </slide-list>
+
+  <!-- 14 · ONE REFERENCE, ANNOTATED ───────────────────────── -->
+  <slide-split label="03 — Annotating references">
+    <span slot="left-title">
+      One reference,
+      <span class="light">annotated.</span>
+    </span>
+    <kv-row key="Reference">A screenshot of a weather app's home screen. <strong>Not a transit app — chosen on purpose.</strong></kv-row>
+    <kv-row key="Model says">Large temperature at the top, small details below, a list of hours in rows, light background, one colour only for alerts.</kv-row>
+    <kv-row key="My note">You get the answer in one second. <strong>Colour appears only when something is wrong.</strong></kv-row>
+    <kv-row key="What to take">For <code>&lt;departure-board&gt;</code>: the next train in large type, the rest in a simple list, <strong>one accent colour used only for delays</strong>.</kv-row>
+    <kv-row key="What to leave">The illustrations and the animated backgrounds — <strong>our product should feel calm and practical</strong>.</kv-row>
+  </slide-split>
+
+  <!-- ═══════════════════════════════════════════════════════ -->
+  <!--  BLOCK 04 — FROM MOODBOARD TO DIRECTION DOCUMENT         -->
+  <!-- ═══════════════════════════════════════════════════════ -->
+
+  <!-- 15 · SECTION: FROM BOARD TO DOCUMENT ────────────────── -->
+  <slide-section variant="light" label="Theory — The document">
+    <span slot="title">From moodboard <span class="light">to document.</span></span>
+    <span slot="desc">The selected, annotated references become a written document — DESIGN.md (some call it StyleGuide.md). It describes the style in words: colours, typography, spacing, interaction, tone.</span>
+    <span slot="desc-right">It is not a moodboard presentation. It is a file the model reads every time it works on the prototype — the single reference for every style decision from here on.</span>
+  </slide-section>
+
+  <!-- 16 · NOT A PRESENTATION ─────────────────────────────── -->
+  <slide-split label="04 — The direction document">
+    <span slot="left-title">
+      Not a
+      <span class="light">presentation.</span>
+    </span>
+    <kv-row key="Who reads it">The AI agent, every time it works on the project from next week on — <strong>and any person who joins the team</strong>.</kv-row>
+    <kv-row key="What it does">Tells the agent how to apply the style and improve the interactions, <strong>so every screen stays consistent with the others</strong>.</kv-row>
+    <kv-row key="Where it lives">In the project root, next to the spec — <strong>and listed in AGENTS.md</strong>, so the agent reads it before changing any style.</kv-row>
+    <kv-row key="The test">Someone who has never seen the moodboard reads it — <strong>and can describe what the product looks like</strong>.</kv-row>
+  </slide-split>
+
+  <!-- 17 · INSIDE DESIGN.md ───────────────────────────────── -->
+  <slide-list label="04 — The direction document" columns="2">
+    <span slot="title">Inside <span class="light">DESIGN.md.</span></span>
+    <li><strong>Colours</strong> Main, secondary, background and status colours (success, warning, error) — each with when to use it.</li>
+    <li><strong>Typography</strong> Fonts, sizes, and how they create hierarchy.</li>
+    <li><strong>Spacing &amp; density</strong> How much space between elements, how much content per screen.</li>
+    <li><strong>Interaction</strong> Transitions, states (hover, loading, error), feedback after an action.</li>
+    <li><strong>Tone</strong> The overall feel — and the voice of the text in the interface.</li>
+    <li><strong>References</strong> The 6–8 selected images with their notes — the reason behind each rule.</li>
+  </slide-list>
+
+  <!-- 18 · DECISIONS, NOT ADJECTIVES ──────────────────────── -->
+  <slide-split label="04 — The direction document">
+    <span slot="left-title">
+      Decisions,
+      <span class="light">not adjectives.</span>
+    </span>
+    <kv-row key="Vague">&ldquo;Clean, modern, friendly.&rdquo; <strong>Every product says this. A model can read it in a thousand ways.</strong></kv-row>
+    <kv-row key="Decided">&ldquo;One accent colour, used only for delays and cancellations. Everything else in greys.&rdquo; <strong>Clear, and easy to check.</strong></kv-row>
+    <kv-row key="Values">When you know them, write them: hex codes, font sizes, spacing steps. <strong>Next week they replace the grey values in tokens.css.</strong></kv-row>
+    <kv-row key="Reasons">Each rule names the reference or the research it comes from. <strong>Every style choice can be traced back.</strong></kv-row>
+    <kv-row key="Do / Don't">A short example pair for each section. <strong>Models follow examples better than descriptions.</strong></kv-row>
+  </slide-split>
+
+  <!-- 19 · BRING WHAT EXISTS ──────────────────────────────── -->
+  <slide-split label="04 — The direction document">
+    <span slot="left-title">
+      Bring what
+      <span class="light">exists.</span>
+    </span>
+    <kv-row key="The case">The product belongs to a company that already has a design system or a UI kit. <strong>Most real projects do.</strong></kv-row>
+    <kv-row key="As tokens">Colours, sizes and spacing already defined as variables — <strong>use them as the starting values</strong>.</kv-row>
+    <kv-row key="As CSS">A stylesheet the model can read directly — <strong>the most precise format</strong>.</kv-row>
+    <kv-row key="As markdown">Components and rules described in text — <strong>treat them like the moodboard notes</strong>.</kv-row>
+    <kv-row key="The rule">The kit is material, not direction. <strong>DESIGN.md decides how much of it to use, and how.</strong></kv-row>
+  </slide-split>
+
+  <!-- ═══════════════════════════════════════════════════════ -->
+  <!--  BLOCK 05 — AI AS A THINKING TOOL                        -->
+  <!-- ═══════════════════════════════════════════════════════ -->
+
+  <!-- 20 · SECTION: A THINKING TOOL ───────────────────────── -->
+  <slide-section label="Theory — AI">
+    <span slot="title">A thinking <span class="light">tool.</span></span>
+    <span slot="desc">Once you have a moodboard and the first notes, AI helps before you commit: to see other options, to find weak spots, to put into words what you feel. Not to generate the final design — to test the direction before everything else depends on it.</span>
+  </slide-section>
+
+  <!-- 21 · EXPLORE, TEST, EXPLAIN ─────────────────────────── -->
+  <slide-3col label="05 — AI as a thinking tool">
+    <span slot="title">Explore, test, <span class="light">explain.</span></span>
+    <col-item tag="Explore">
+      <h3>Alternatives</h3>
+      <p>Ask for three directions from the same brief: safe, bold, unexpected. Not to pick one — to see what each would give up.</p>
+    </col-item>
+    <col-item tag="Test">
+      <h3>Weak spots</h3>
+      <p>Do the references contradict each other? Does the style still work on the hardest screens — a cancelled train, an empty list, an error?</p>
+    </col-item>
+    <col-item tag="Explain">
+      <h3>Reasons</h3>
+      <p>Why does this combination give this feeling? Ask the model to explain — then keep the explanation that matches what you see.</p>
+    </col-item>
+  </slide-3col>
+
+  <!-- 22 · AI WIDENS, YOU CHOOSE ──────────────────────────── -->
+  <slide-split label="05 — AI as a thinking tool">
+    <span slot="left-title">
+      AI widens,
+      <span class="light">you choose.</span>
+    </span>
+    <kv-row key="What you give">The brief, your annotated selection, the hardest states from the spec. <strong>Real context, not an empty prompt.</strong></kv-row>
+    <kv-row key="What you ask">Alternatives with reasons, contradictions, things you missed. <strong>Not a finished style.</strong></kv-row>
+    <kv-row key="The trap">Letting the model choose. <strong>It gives you the average of everything it has seen</strong> — a product that looks like all the others.</kv-row>
+    <kv-row key="The check">Does the result still answer your three questions — density, hierarchy, tone? <strong>If not, it belongs to another product.</strong></kv-row>
+    <kv-row key="The decision">Yours. <strong>The model shows more options; you pick one.</strong></kv-row>
+  </slide-split>
+
+  <!-- 23 · STATEMENT: A DESIGN POSITION ───────────────────── -->
+  <slide-statement label="05 — AI as a thinking tool" source="The role of judgement">
+    <span slot="quote">
+      <span class="light" style="display:block;margin:0">How a product should feel is a choice only the designer can make.</span>
+      That's why DESIGN.md is a point of view, not just a list of styles.
+    </span>
+  </slide-statement>
+
+  <!-- ═══════════════════════════════════════════════════════ -->
+  <!--  BLOCK 06 — HANDS-ON · THE GUIDED EXERCISE                -->
+  <!-- ═══════════════════════════════════════════════════════ -->
+
+  <!-- 24 · HANDS-ON ────────────────────────────────────────── -->
+  <slide-burst label="Hands-on">
+    <span slot="title"><span class="light">Hands-on.</span> Twenty-five minutes.</span>
+    <span slot="desc">Guided exercise: the references you've started collecting become a moodboard, the moodboard becomes a selection, the selection becomes the first draft of DESIGN.md. Write notes as you go — the document is only as good as the notes behind it.</span>
+  </slide-burst>
+
+  <!-- 25 · THE DIRECTION, STEP BY STEP ────────────────────── -->
+  <slide-list label="Hands-on — task">
+    <span slot="title">The direction, <span class="light">step by step.</span></span>
+    <li><strong>01 — Moodboard.</strong> Get to 15–20 references in one place — a few from other categories, one or two counter-references.</li>
+    <li><strong>02 — Annotate.</strong> Get the model's description for each, then add your note: what stands out, what to take, what to leave.</li>
+    <li><strong>03 — Select.</strong> Cut to 6–8. Write one sentence on what they have in common.</li>
+    <li><strong>04 — Draft.</strong> Start DESIGN.md with colours and tone — decisions, not adjectives.</li>
+    <li><strong>05 — Commit.</strong> Push the moodboard export, the notes and the draft — and list DESIGN.md in AGENTS.md.</li>
+  </slide-list>
+
+  <!-- ═══════════════════════════════════════════════════════ -->
+  <!--  WRAP-UP                                                 -->
+  <!-- ═══════════════════════════════════════════════════════ -->
+
+  <!-- 26 · WHAT GOOD LOOKS LIKE TONIGHT ────────────────────── -->
+  <slide-3col label="08 — Wrap-up">
+    <span slot="title">What good looks like <span class="light">tonight.</span></span>
+    <col-item tag="Moodboard">
+      <h3>Focused</h3>
+      <p>Started wide, ended narrow: 6–8 references that answer the three questions the same way.</p>
+    </col-item>
+    <col-item tag="Notes">
+      <h3>Readable</h3>
+      <p>Every reference says what it shows and why you kept it. A model can understand the moodboard without seeing it.</p>
+    </col-item>
+    <col-item tag="Document">
+      <h3>Clear</h3>
+      <p>DESIGN.md started with rules you can check, values where you have them, and the reference behind each rule.</p>
+    </col-item>
+  </slide-3col>
+
+  <!-- 27 · CLOSING ────────────────────────────────────────── -->
+  <slide-closing eyebrow="Digital Product Design in the AI Era — Lesson 08">
+    <span slot="title">Before <span class="light">next session.</span></span>
+    <closing-card label="Homework A">Finish the moodboard: 15–20 references, each with a note. Then the selection of 6–8, with one sentence on what they share.</closing-card>
+    <closing-card label="Homework B">Complete DESIGN.md: colours, typography, spacing and density, interaction, tone. If there is an existing design system or UI kit, add it as tokens, CSS or markdown.</closing-card>
+    <closing-card label="Homework C">Test it: give DESIGN.md to a colleague — or a new AI chat — without the moodboard, and ask them to describe the product. Fix what they get wrong. Next lesson: Implementation.</closing-card>
+  </slide-closing>
+
+</div><!-- /deck -->
+
+<script src="deck.config.js"></script>
+<script src="deck.js"></script>

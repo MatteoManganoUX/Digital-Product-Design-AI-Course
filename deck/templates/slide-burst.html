@@ -1,0 +1,36 @@
+<title>Template — slide-burst</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300;0,400;0,600;0,700;0,800;1,400&display=swap">
+<link rel="stylesheet" href="../styles.css">
+
+<!--
+  ┌─────────────────────────────────────────────────────────┐
+  │ slide-burst                                             │
+  │ White background with red radiating-lines motif on      │
+  │ the right. Used as a visual section opener when         │
+  │ slide-section feels too minimal.                        │
+  ├─────────────────────────────────────────────────────────┤
+  │ Attributes                                              │
+  │   label   eyebrow at top-left                           │
+  │                                                         │
+  │ Slots                                                   │
+  │   title   large heading on the left                     │
+  │           use <span class="light"> for thin-weight line │
+  │   desc    short paragraph at the bottom-left            │
+  │                                                         │
+  │ The canvas burst is drawn automatically and redraws     │
+  │ on window resize. Content is constrained to 58% width   │
+  │ so it never overlaps the burst graphic.                 │
+  └─────────────────────────────────────────────────────────┘
+-->
+
+<div class="deck">
+  <slide-burst label="Section 04">
+    <span slot="title"><span class="light">AI</span>Ecosystem.</span>
+    <span slot="desc">Local models, cloud APIs, cost structures, privacy trade-offs, and how to choose the right tool for the right task in a design workflow.</span>
+  </slide-burst>
+</div>
+
+<script src="../deck.config.js"></script>
+<script src="../deck.js"></script>

@@ -1,0 +1,44 @@
+<title>Template — slide-flow</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300;0,400;0,600;0,700;0,800;1,400&display=swap">
+<link rel="stylesheet" href="../styles.css">
+
+<!--
+  ┌─────────────────────────────────────────────────────────┐
+  │ slide-flow                                              │
+  │ Horizontal process diagram. White background.           │
+  │ Use for sequential workflows where each step has        │
+  │ a clear input/output.                                   │
+  ├─────────────────────────────────────────────────────────┤
+  │ Attributes                                              │
+  │   label   eyebrow                                       │
+  │                                                         │
+  │ Slots                                                   │
+  │   title   heading above the flow diagram                │
+  │           — inline weight variation via style=""        │
+  │                                                         │
+  │ Children: <flow-step>                                   │
+  │   num     step number e.g. "01"                         │
+  │   name    step title shown large                        │
+  │   label   small tag at the bottom e.g. "Input"          │
+  │   content body text describing the step                 │
+  │                                                         │
+  │ Arrows between steps are injected automatically.        │
+  │ 5 steps is the comfortable maximum for 16:9.            │
+  └─────────────────────────────────────────────────────────┘
+-->
+
+<div class="deck">
+  <slide-flow label="08 — Demonstration">
+    <span slot="title">Research to prototype <span style="font-weight:300">in one session.</span></span>
+    <flow-step num="01" name="Research"      label="Input">Raw interview notes, field observations, competitive screenshots. Unstructured.</flow-step>
+    <flow-step num="02" name="Synthesis"     label="Insight">AI-assisted clustering of patterns, needs, and contradictions into structured markdown.</flow-step>
+    <flow-step num="03" name="Specification" label="Spec">A structured document: context, requirements, decisions, constraints — machine-readable.</flow-step>
+    <flow-step num="04" name="Scaffold"      label="Code">AI reads the spec and generates project structure, component skeletons, and data models.</flow-step>
+    <flow-step num="05" name="Prototype"     label="Ship">Working, deployable interface. Every component traces back to a spec clause, which traces back to a research finding.</flow-step>
+  </slide-flow>
+</div>
+
+<script src="../deck.config.js"></script>
+<script src="../deck.js"></script>

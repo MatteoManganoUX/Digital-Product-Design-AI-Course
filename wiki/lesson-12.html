@@ -1,0 +1,96 @@
+<meta charset="utf-8">
+<title>Lesson 12 — User test and Handoff</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300;0,400;0,600;0,700;0,800;1,400&display=swap">
+<link rel="stylesheet" href="wiki.css">
+
+<main>
+  <span class="eyebrow">Lesson 12 · 3 hours</span>
+  <h1>User test and Handoff<span class="light">.</span></h1>
+
+  <p class="lede">
+    <strong>A test is not finished when the session ends — it is finished when the fix is checked.</strong>
+    Tonight the prototype meets a person and a browser agent: a script grounded in the real code, a recorded
+    session with a peer, an agent run of the same script, a report built on evidence, a backlog, and a fix
+    that is checked again.
+  </p>
+
+  <h2>What you walked out <span class="light">with.</span></h2>
+  <ul class="list">
+    <li><span class="li-text"><strong>Two kinds of checking</strong> — the spec check asks "does it do what we wrote?" and finds missing and broken things; the user test asks "can a person use it without help?" and finds confusing things. Tonight you do both.</span></li>
+    <li><span class="li-text"><strong>Five decisions before you start</strong> — one goal question, three to five tasks, the users, about twelve minutes per session, what you record — and success decided task by task before the test, not after.</span></li>
+    <li><span class="li-text"><strong>A script that knows the code</strong> — the agent reads the repo, the spec and DESIGN.md, so every task follows a path that exists. Scenarios, not instructions: never name a button or a screen, and cover at least one non-happy state.</span></li>
+    <li><span class="li-text"><strong>A human session, run remotely</strong> — the tester opens your link, shares the screen and thinks aloud; the call is recorded and transcribed. Ask before you record, don't help, don't explain — the silence is data.</span></li>
+    <li><span class="li-text"><strong>A tester that never gets tired</strong> — a browser agent (Playwright MCP, Claude in Chrome) follows the same script and logs every step. The human shows what confuses, the agent shows what breaks; what both hit is almost certainly real.</span></li>
+    <li><span class="li-text"><strong>From evidence to fix</strong> — your own insights note first, then a report where every finding has a quote, a timestamp and a location in the code or the spec; a backlog ordered by severity and effort; one fix on a branch, the diff reviewed, the agent run again, the CHANGELOG updated.</span></li>
+  </ul>
+
+  <h2>The <span class="light">slides.</span></h2>
+  <p>
+    The full deck from the session — two kinds of checking, five decisions, what makes a good task, a script
+    that knows the code, one prompt two ways, testing when everyone is online, roles and consent, how to
+    moderate, the browser agent, human and agent, from transcript to report, the backlog, fix and re-check,
+    and the hands-on steps for each block.
+  </p>
+  <p style="margin-top:28px">
+    <a class="btn btn-primary" href="../deck/lesson-12.html" target="_blank" rel="noopener">Open the slides</a>
+  </p>
+  <p class="note">
+    The deck opens full screen in a new tab and scales to your window. Navigate with the arrow keys, the
+    on-screen arrows, or the slide selector in the bottom bar.
+  </p>
+
+  <h2>Session <span class="light">schedule.</span></h2>
+  <div class="kv"><span class="k">20 min</span><span class="v">Test basics and the script — goal, tasks, users, and a script written with the AI</span></div>
+  <div class="kv"><span class="k">20 min</span><span class="v">Hands-on — write your script: generate it, review it, walk the path</span></div>
+  <div class="kv"><span class="k">20 min</span><span class="v">The human test — how to run a session when everyone is online; roles, consent, how to moderate</span></div>
+  <div class="kv"><span class="k">30 min</span><span class="v">Hands-on — run it with a peer: test each other's prototype, twelve minutes each</span></div>
+  <div class="kv"><span class="k">15 min</span><span class="v">The agent test — the same script, run by a browser agent</span></div>
+  <div class="kv"><span class="k">25 min</span><span class="v">Hands-on — run it with the agent, collect the log, write your insights note</span></div>
+  <div class="kv"><span class="k">40 min</span><span class="v">Report, backlog and fixes — evidence in, findings out; fix one ticket and check it</span></div>
+  <div class="kv"><span class="k">10 min</span><span class="v">Wrap-up — what a good result looks like, homework</span></div>
+  <div class="kv"><span class="k">Homework</span><span class="v">A — finish the fixes from this cycle and run the agent script again; write down what is fixed and what is left · B — run one more human session with a different tester and compare it with tonight's report · C — update the spec and the CHANGELOG with what the test taught you</span></div>
+
+  <h2>The <span class="light">examples.</span></h2>
+  <p>
+    Four example prompts — one for each step of the test — and a template for your own insights note. The
+    model drafts, runs and sorts; what the test is about, and what the findings mean, stays yours. Adapt them
+    to your own project; the anchor is the lesson, the wording is yours.
+  </p>
+  <ul class="list">
+    <li><span class="li-text"><strong>prompt-01-script.md</strong> — write the test script from the repo and the spec: your goal, four scenario tasks with expected path and success criterion, no button names, at least one non-happy state. <a href="examples/lesson-12/prompt-01-script.md" download>Download</a></span></li>
+    <li><span class="li-text"><strong>prompt-02-agent-run.md</strong> — run the script with a browser agent on your link: one task at a time, only what a user would see, a step-by-step log with screenshots. <a href="examples/lesson-12/prompt-02-agent-run.md" download>Download</a></span></li>
+    <li><span class="li-text"><strong>insights-template.md</strong> — the designer's insights note: five to fifteen lines in your own words, written before you ask for any report. <a href="examples/lesson-12/insights-template.md" download>Download</a></span></li>
+    <li><span class="li-text"><strong>prompt-03-report.md</strong> — from transcript, agent log, spec and code to a report: every finding with evidence and a location, your insights note driving the analysis. <a href="examples/lesson-12/prompt-03-report.md" download>Download</a></span></li>
+    <li><span class="li-text"><strong>prompt-04-backlog-fix.md</strong> — sort the findings into a backlog, fix one ticket with a tight scope, run the agent again and record it. <a href="examples/lesson-12/prompt-04-backlog-fix.md" download>Download</a></span></li>
+  </ul>
+
+  <h2>Where to go <span class="light">next.</span></h2>
+  <div class="cards two" style="margin-top:24px">
+    <div class="card">
+      <span class="tag">Next lesson</span>
+      <h3>Release and Final Presentation</h3>
+      <p>The full day that closes the course: the release of your prototype and the final presentation of the project. Bring the fixed prototype and the test report.</p>
+      <a class="card-link" href="lesson-13.html">Open the lesson</a>
+    </div>
+  </div>
+
+  <h2>Bibliography<span class="light">.</span></h2>
+  <p>Further reading on the topics covered in this session — running user tests, and testing with a browser agent.</p>
+
+  <span class="tag">User testing</span>
+  <ul class="list">
+    <li><span class="li-text"><strong>Why you only need to test with 5 users</strong> — Jakob Nielsen: small, repeated tests find most problems — the reason for three to five testers per round. <a href="https://www.nngroup.com/articles/why-you-only-need-to-test-with-5-users/" target="_blank" rel="noopener">nngroup.com — Test with 5 users</a></span></li>
+    <li><span class="li-text"><strong>Thinking aloud</strong> — Nielsen Norman Group: the method behind tonight's sessions, and why the moderator stays quiet. <a href="https://www.nngroup.com/articles/thinking-aloud-the-1-usability-tool/" target="_blank" rel="noopener">nngroup.com — Thinking aloud</a></span></li>
+    <li><span class="li-text"><strong>Rocket Surgery Made Easy</strong> — Steve Krug: a do-it-yourself guide to running small usability tests and acting on what you find. <a href="https://sensible.com/rocket-surgery-made-easy/" target="_blank" rel="noopener">sensible.com — Rocket Surgery Made Easy</a></span></li>
+  </ul>
+
+  <span class="tag">Testing with an agent</span>
+  <ul class="list">
+    <li><span class="li-text"><strong>Playwright MCP</strong> — Microsoft: the MCP server that lets an agent drive a real browser — open, click, type and read the page. <a href="https://github.com/microsoft/playwright-mcp" target="_blank" rel="noopener">github.com/microsoft/playwright-mcp</a></span></li>
+    <li><span class="li-text"><strong>Keep a Changelog</strong> — a simple convention for writing down what changed and why — every fix from the backlog ends up here. <a href="https://keepachangelog.com" target="_blank" rel="noopener">keepachangelog.com</a></span></li>
+  </ul>
+</main>
+
+<script src="app.js"></script>

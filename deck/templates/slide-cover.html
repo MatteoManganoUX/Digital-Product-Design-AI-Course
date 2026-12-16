@@ -1,0 +1,33 @@
+<title>Template — slide-cover</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300;0,400;0,600;0,700;0,800;1,400&display=swap">
+<link rel="stylesheet" href="../styles.css">
+<!--
+  ┌─────────────────────────────────────────────────────────┐
+  │ slide-cover                                             │
+  │ Opening slide for each lesson.                          │
+  ├─────────────────────────────────────────────────────────┤
+  │ Attributes                                              │
+  │   lesson       e.g. "Lesson 01"                         │
+  │   bottom-text  subtitle line at the bottom              │
+  │                                                         │
+  │ Slots                                                   │
+  │   headline     h1 content — use <span class="light">    │
+  │                for the thin-weight line                 │
+  └─────────────────────────────────────────────────────────┘
+-->
+
+<div class="deck">
+  <slide-cover
+    lesson="Lesson 01"
+    bottom-text="Introduction — Course structure, workflow &amp; project setup">
+    <span slot="headline">
+      <span class="light">Digital Product Design</span>
+      in the AI Era
+    </span>
+  </slide-cover>
+</div>
+
+<script src="../deck.config.js"></script>
+<script src="../deck.js"></script>

@@ -1,0 +1,101 @@
+<meta charset="utf-8">
+<title>Lesson 06 — Specification</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300;0,400;0,600;0,700;0,800;1,400&display=swap">
+<link rel="stylesheet" href="wiki.css">
+
+<main>
+  <span class="eyebrow">Lesson 06 · 3 hours</span>
+  <h1>Specification<span class="light">.</span></h1>
+
+  <p class="lede">
+    <strong>A good specification translates design intent into behaviour that can be understood, implemented
+    and evaluated — by people and AI</strong> — tonight the reduced set becomes logic: what the product does,
+    in what sequence, under which conditions. One unit per behaviour, grouped by feature, every unit carrying
+    its sources — written once, verified once, living from tonight.
+  </p>
+
+  <h2>What you walked out <span class="light">with.</span></h2>
+  <ul class="list">
+    <li><span class="li-text"><strong>The definition, sharpened</strong> — what a specification is and what it is not: the product's functioning logic, never how it is built — one text for three readers: the designer, the developer, the AI.</span></li>
+    <li><span class="li-text"><strong>The anatomy of a unit</strong> — actor, action, response, conditions, state changes — the wireframe's old job, carried in structured language with a granularity boxes and arrows never had.</span></li>
+    <li><span class="li-text"><strong>The specification, drafted</strong> — one unit per behaviour, not per story: many stories can feed one unit, one story can feed several — grouped by feature, every unit citing its stories, touchpoints and quotes.</span></li>
+    <li><span class="li-text"><strong>The verification move</strong> — read the conditions and ask how the product could fail the unit: what's missing, what's uncheckable — [fatal], [fixable], [note]. If you cannot say how it fails, you cannot check it.</span></li>
+    <li><span class="li-text"><strong>A defined homework task</strong> — complete the specification, run the verifiability pass, version the spec with the repository and keep it living.</span></li>
+  </ul>
+
+  <h2>The <span class="light">slides.</span></h2>
+  <p>
+    The full deck from the session — what a specification is and the three readers it serves, the five parts
+    of a unit, the worked example from many stories to one unit, how a spec fails, versioning and traceability,
+    and the guided exercise.
+  </p>
+  <p style="margin-top:28px">
+    <a class="btn btn-primary" href="../deck/lesson-06.html" target="_blank" rel="noopener">Open the slides</a>
+  </p>
+  <p class="note">
+    The deck opens full screen in a new tab and scales to your window. Navigate with the arrow keys, the
+    on-screen arrows, or the slide selector in the bottom bar.
+  </p>
+
+  <h2>Session <span class="light">schedule.</span></h2>
+  <div class="kv"><span class="k">15 min</span><span class="v">Where you are — the concept document reviewed: direction chosen, reduced set, cut list kept</span></div>
+  <div class="kv"><span class="k">45 min</span><span class="v">What a specification is — and what it is not: what, never how; three readers, one text — verifiable, shareable, promptable</span></div>
+  <div class="kv"><span class="k">30 min</span><span class="v">The anatomy — the wireframe's successor, the five parts of a unit, one unit written, functional then visual</span></div>
+  <div class="kv"><span class="k">30 min</span><span class="v">From story to unit — many stories, one unit: the worked example on the commute; how a spec fails</span></div>
+  <div class="kv"><span class="k">30 min</span><span class="v">The living document — versioned, or lying: feedback from downstream, the traceability chain, committed with the code</span></div>
+  <div class="kv"><span class="k">25 min</span><span class="v">Hands-on — the guided exercise: open, write one unit per behaviour, reference every source, verify, commit</span></div>
+  <div class="kv"><span class="k">5 min</span><span class="v">Wrap-up — the spec is the point, what good looks like tonight, homework</span></div>
+  <div class="kv"><span class="k">Homework</span><span class="v">A — complete the specification: every story in the reduced set covered by at least one unit, grouped by feature, every unit with all its source references · B — run the verifiability pass: three units at random — for each, say how it could fail · C — version the spec with the repository and keep it living: every change that touches behaviour feeds back into it</span></div>
+
+  <h2>The <span class="light">examples.</span></h2>
+  <p>
+    Two example prompts — one for the guided exercise, one for the verifiability pass. The agent keeps the
+    format and attacks the writing; the logic, the edges and the repairs stay yours. Adapt them to your own
+    concept document; the anchor is the lesson, the wording is yours.
+  </p>
+  <ul class="list">
+    <li><span class="li-text"><strong>prompt-01-specification.md</strong> — write the specification: one unit per behaviour in the five-part anatomy, grouped by feature — every source cited, "unspecified" instead of invented, [open] choices left to you, the coverage map. <a href="examples/lesson-06/prompt-01-specification.md" download>Download</a></span></li>
+    <li><span class="li-text"><strong>prompt-02-verification.md</strong> — run the verifiability pass: how it fails, what's missing, what's uncheckable — attack the writing, not the idea; [fatal] / [fixable] / [note]; the model finds, you repair. <a href="examples/lesson-06/prompt-02-verification.md" download>Download</a></span></li>
+  </ul>
+
+  <h2>Where to go <span class="light">next.</span></h2>
+  <div class="cards two" style="margin-top:24px">
+    <div class="card">
+      <span class="tag">Next lesson</span>
+      <h3>Scaffolding</h3>
+      <p>From logic to structure: the specification becomes the frame the product is built on. Bring the spec, verified and committed.</p>
+      <a class="card-link" href="lesson-07.html">Open the lesson</a>
+    </div>
+  </div>
+
+  <h2>Bibliography<span class="light">.</span></h2>
+  <p>Further reading on the topics covered in this session — specification, behaviour, verifiability, and the living document.</p>
+
+  <span class="tag">Writing behaviour</span>
+  <ul class="list">
+    <li><span class="li-text"><strong>Behavior-driven development</strong> — the given / when / then frame: behaviour written in plain language, readable by designers, developers and machines alike — the closest cousin of tonight's anatomy. <a href="https://en.wikipedia.org/wiki/Behavior-driven_development" target="_blank" rel="noopener">en.wikipedia.org — Behavior-driven development</a></span></li>
+    <li><span class="li-text"><strong>Specification by Example</strong> — Gojko Adzic: concrete examples as the specification — every requirement checkable, because every requirement is an example that either holds or doesn't. <a href="https://gojko.net/books/specification-by-example/" target="_blank" rel="noopener">gojko.net — Specification by Example</a></span></li>
+    <li><span class="li-text"><strong>EARS — Easy Approach to Requirements Syntax</strong> — Alistair Mavin: a handful of sentence patterns for conditions, events and unwanted behaviour — structured natural language, no ambiguity left in the gaps. <a href="https://alistairmavin.com/ears/" target="_blank" rel="noopener">alistairmavin.com — EARS</a></span></li>
+  </ul>
+
+  <span class="tag">Traceability and the living document</span>
+  <ul class="list">
+    <li><span class="li-text"><strong>Requirements traceability</strong> — the chain in its classic form: every requirement linked back to its source and forward to what implements it — interface ← spec ← story ← touchpoint ← quote. <a href="https://en.wikipedia.org/wiki/Requirements_traceability" target="_blank" rel="noopener">en.wikipedia.org — Requirements traceability</a></span></li>
+    <li><span class="li-text"><strong>Living Documentation</strong> — Cyrille Martraire: documentation that evolves with the product it describes — versioned, updated, trusted — or it has already started lying. <a href="https://www.oreilly.com/library/view/living-documentation-continuous/9780134689418/" target="_blank" rel="noopener">oreilly.com — Living Documentation</a></span></li>
+  </ul>
+
+  <span class="tag">Specs and AI</span>
+  <ul class="list">
+    <li><span class="li-text"><strong>Spec Kit</strong> — GitHub's open toolkit for spec-driven development with AI agents: the specification as the source the machine builds from — promptable by construction. <a href="https://github.com/github/spec-kit" target="_blank" rel="noopener">github.com/github/spec-kit</a></span></li>
+    <li><span class="li-text"><strong>Prompt Engineering Guide</strong> — behind "promptable": structured context passed to a model as-is — vague in, vague out. <a href="https://www.promptingguide.ai" target="_blank" rel="noopener">promptingguide.ai</a></span></li>
+  </ul>
+
+  <span class="tag">The course method</span>
+  <ul class="list">
+    <li><span class="li-text"><strong>Spec Driven Design</strong> — Edoardo Torda, one of your teachers. The article series this course's method is built on — tonight's lesson is its namesake. <a href="https://medium.com/@edoardotorda" target="_blank" rel="noopener">medium.com/@edoardotorda</a></span></li>
+  </ul>
+</main>
+
+<script src="app.js"></script>

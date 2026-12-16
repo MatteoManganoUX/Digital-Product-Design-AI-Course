@@ -1,0 +1,104 @@
+<meta charset="utf-8">
+<title>Lesson 07 — Scaffolding</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300;0,400;0,600;0,700;0,800;1,400&display=swap">
+<link rel="stylesheet" href="wiki.css">
+
+<main>
+  <span class="eyebrow">Lesson 07 · 3 hours</span>
+  <h1>Scaffolding<span class="light">.</span></h1>
+
+  <p class="lede">
+    <strong>A well-structured prototype is not an early production system; it is a flexible environment for
+    exploring and evaluating interaction decisions</strong> — tonight the specification gets a body: files,
+    components, behaviour you can click. Plain web on purpose, one file per job, mock data carrying every
+    state the spec names — not the product yet, the skeleton the product will grow on.
+  </p>
+
+  <h2>What you walked out <span class="light">with.</span></h2>
+  <ul class="list">
+    <li><span class="li-text"><strong>The definition, sharpened</strong> — what a scaffold is and what it is not: a clickable skeleton that implements the spec's units, organised in components, ready to receive style — never an early production system. Greybox, on purpose: style now makes you judge the looks instead of the logic.</span></li>
+    <li><span class="li-text"><strong>The structure argument</strong> — read the project like a Figma file: one big file costs time, precision and money on every change, and long files get read in pieces and rewritten more than asked. One file, one job — from monolith to separated to components.</span></li>
+    <li><span class="li-text"><strong>A project you can read</strong> — plain HTML, CSS and JavaScript, no framework, no build step; components that work like Figma components — master, instance, override; mock data with every spec state and a switch to reach them; an AGENTS.md as the map; spec IDs in every component header.</span></li>
+    <li><span class="li-text"><strong>The conversation with development</strong> — anticipate what changes the experience (boundaries, data shape, states), ask what constrains it (design system, platforms, technical limits), leave what only changes the code. And for mobile: an HTML prototype with an environment file, not a native one — except where the experience lives in a native capability.</span></li>
+    <li><span class="li-text"><strong>A defined homework task</strong> — complete the scaffold, finish the evaluation list, talk to a developer — and start collecting visual references for Direction.</span></li>
+  </ul>
+
+  <h2>The <span class="light">slides.</span></h2>
+  <p>
+    The full deck from the session — three scaffolds and one idea, scaffold not product, the three costs of one
+    big file, components as in Figma, the readable project, data and states, the map and the thread, what to
+    anticipate with development, the native trap and the environment file, and the guided exercise.
+  </p>
+  <p style="margin-top:28px">
+    <a class="btn btn-primary" href="../deck/lesson-07.html" target="_blank" rel="noopener">Open the slides</a>
+  </p>
+  <p class="note">
+    The deck opens full screen in a new tab and scales to your window. Navigate with the arrow keys, the
+    on-screen arrows, or the slide selector in the bottom bar.
+  </p>
+
+  <h2>Session <span class="light">schedule.</span></h2>
+  <div class="kv"><span class="k">30 min</span><span class="v">What scaffolding is — construction, software, design: three scaffolds, one idea; scaffold, not product — greybox on purpose, disposable but not careless</span></div>
+  <div class="kv"><span class="k">30 min</span><span class="v">Why structure matters — read it like a Figma file; one big file, three costs — time, precision, money — and the hidden fourth; one file, one job</span></div>
+  <div class="kv"><span class="k">30 min</span><span class="v">Structuring a project — plain web, agnostic by design; components as in Figma; a project you can read; data and states, faked properly; the map and the thread</span></div>
+  <div class="kv"><span class="k">30 min</span><span class="v">Talking to development — why now; anticipate, ask, leave; when the boundary blurs</span></div>
+  <div class="kv"><span class="k">30 min</span><span class="v">Mobile projects — the native trap and its exceptions; the environment file: viewport, touch, navigation, in hand</span></div>
+  <div class="kv"><span class="k">25 min</span><span class="v">Hands-on — the guided exercise: map, generate, click, evaluate, commit</span></div>
+  <div class="kv"><span class="k">5 min</span><span class="v">Wrap-up — separated, traced, checked: what good looks like tonight, homework</span></div>
+  <div class="kv"><span class="k">Homework</span><span class="v">A — complete the scaffold: every spec unit implemented and reachable, every condition represented in the mock data — still greybox, still plain web · B — finish the evaluation: the list of missing or incorrect behaviours, each tied to its spec unit — fix the ones that break the logic, keep the rest on the list · C — show the scaffold to a developer, or write the three questions you would ask one; and start collecting visual references for Direction</span></div>
+
+  <h2>The <span class="light">examples.</span></h2>
+  <p>
+    Three example prompts — one for each move of the guided exercise: the map, the scaffold, the evaluation.
+    The agent writes the files and walks the units; the structure, the boundaries and the verdict stay yours.
+    Adapt them to your own specification; the anchor is the lesson, the wording is yours.
+  </p>
+  <ul class="list">
+    <li><span class="li-text"><strong>prompt-01-map.md</strong> — write the AGENTS.md: folder structure, naming, rules — one component per file, no framework, no inline styles — plus the environment section if your product lives on a phone. <a href="examples/lesson-07/prompt-01-map.md" download>Download</a></span></li>
+    <li><span class="li-text"><strong>prompt-02-scaffold.md</strong> — generate the scaffold from the spec: separate files, one component per piece of interface, mock data covering every condition, a state switch, spec IDs in every component header — no style. <a href="examples/lesson-07/prompt-02-scaffold.md" download>Download</a></span></li>
+    <li><span class="li-text"><strong>prompt-03-evaluation.md</strong> — evaluate the scaffold against the spec: walk every unit, force every edge case through the data, list what is missing or incorrect — each item tied to the unit it breaks; the model finds, you repair. <a href="examples/lesson-07/prompt-03-evaluation.md" download>Download</a></span></li>
+  </ul>
+
+  <h2>Where to go <span class="light">next.</span></h2>
+  <div class="cards two" style="margin-top:24px">
+    <div class="card">
+      <span class="tag">Next lesson</span>
+      <h3>Direction</h3>
+      <p>From "it works" to "it has a face": the greybox scaffold receives its visual direction. Bring the scaffold, committed, and the references you collected.</p>
+      <a class="card-link" href="lesson-08.html">Open the lesson</a>
+    </div>
+  </div>
+
+  <h2>Bibliography<span class="light">.</span></h2>
+  <p>Further reading on the topics covered in this session — structure, components, the project map, and the mobile environment.</p>
+
+  <span class="tag">Structure and components</span>
+  <ul class="list">
+    <li><span class="li-text"><strong>Separation of concerns</strong> — the principle behind one file, one job: each part of a system addresses one concern, so a change to one doesn't drag the others along. <a href="https://en.wikipedia.org/wiki/Separation_of_concerns" target="_blank" rel="noopener">en.wikipedia.org — Separation of concerns</a></span></li>
+    <li><span class="li-text"><strong>Web Components</strong> — MDN: custom elements, shadow DOM and templates — the platform's own component model, the plain-web counterpart of a Figma master and its instances. <a href="https://developer.mozilla.org/en-US/docs/Web/API/Web_components" target="_blank" rel="noopener">developer.mozilla.org — Web Components</a></span></li>
+    <li><span class="li-text"><strong>Atomic Design</strong> — Brad Frost: interfaces as systems of components, from the smallest piece to the full page — the vocabulary designers and developers already share. <a href="https://atomicdesign.bradfrost.com" target="_blank" rel="noopener">atomicdesign.bradfrost.com</a></span></li>
+    <li><span class="li-text"><strong>Design tokens</strong> — the W3C Design Tokens Community Group: the few global variables — colour, type, space — as a shared format; tonight's greybox tokens.css, filled next week. <a href="https://www.designtokens.org" target="_blank" rel="noopener">designtokens.org</a></span></li>
+  </ul>
+
+  <span class="tag">The map and the model</span>
+  <ul class="list">
+    <li><span class="li-text"><strong>AGENTS.md</strong> — the open format for the project map: a README for agents — structure, rules and conventions, the first thing the model reads at the start of every session. <a href="https://agents.md" target="_blank" rel="noopener">agents.md</a></span></li>
+    <li><span class="li-text"><strong>Effective context engineering for AI agents</strong> — Anthropic: why what the model reads decides what it writes — the case behind small files and a precise map, instead of one big file read in full. <a href="https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents" target="_blank" rel="noopener">anthropic.com — Effective context engineering</a></span></li>
+  </ul>
+
+  <span class="tag">The mobile environment</span>
+  <ul class="list">
+    <li><span class="li-text"><strong>Human Interface Guidelines</strong> — Apple: the iOS conventions your environment file describes — tab bars, navigation stacks, sheets, 44 pt tap targets, safe areas. <a href="https://developer.apple.com/design/human-interface-guidelines" target="_blank" rel="noopener">developer.apple.com — Human Interface Guidelines</a></span></li>
+    <li><span class="li-text"><strong>Material Design 3</strong> — Google: the Android counterpart — navigation patterns, back behaviour, touch targets — the other half of "iOS vs Android". <a href="https://m3.material.io" target="_blank" rel="noopener">m3.material.io</a></span></li>
+    <li><span class="li-text"><strong>CSS env() and safe areas</strong> — MDN: how a web prototype respects the notch and the home indicator — the viewport section of the environment file, written in CSS. <a href="https://developer.mozilla.org/en-US/docs/Web/CSS/env" target="_blank" rel="noopener">developer.mozilla.org — env()</a></span></li>
+  </ul>
+
+  <span class="tag">The course method</span>
+  <ul class="list">
+    <li><span class="li-text"><strong>Spec Driven Design</strong> — Edoardo Torda, one of your teachers. The article series this course's method is built on — tonight the specification becomes the frame the prototype is built on. <a href="https://medium.com/@edoardotorda" target="_blank" rel="noopener">medium.com/@edoardotorda</a></span></li>
+  </ul>
+</main>
+
+<script src="app.js"></script>

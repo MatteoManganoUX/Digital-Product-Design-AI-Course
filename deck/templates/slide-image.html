@@ -1,0 +1,44 @@
+<title>Template — slide-image</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300;0,400;0,600;0,700;0,800;1,400&display=swap">
+<link rel="stylesheet" href="../styles.css">
+
+<!--
+  ┌─────────────────────────────────────────────────────────┐
+  │ slide-image                                             │
+  │ A single centered image on black background.            │
+  │ Rides slide-statement (class img-slide) — no dedicated   │
+  │ component; the img fills the quote slot.                 │
+  ├─────────────────────────────────────────────────────────┤
+  │ Attributes                                              │
+  │   label    eyebrow identifying the section               │
+  │   src      path to the image, relative to the deck      │
+  │   alt      accessible description of the image           │
+  │                                                         │
+  │ Slots                                                   │
+  │   quote    the img element (inline-styled, centered)   │
+  │                                                         │
+  │ Depends on the scoped rule in styles.css:               │
+  │   slide-statement.img-slide .s-statement blockquote     │
+  │     { margin: 0 auto; }                                  │
+  │                                                         │
+  │ ponytail: no dedicated <slide-image> component —        │
+  │ ceiling: one image slide per deck; if a second          │
+  │ appears, add a <slide-image> element to deck.js         │
+  └─────────────────────────────────────────────────────────┘
+-->
+
+<div class="deck">
+  <slide-statement class="img-slide" label="04 — The plugins">
+    <span slot="quote">
+      <img
+        src="assets/lesson-03-caveman-ponytail.png"
+        alt="Caveman and Ponytail active in the same session"
+        style="display:block;margin:auto;max-width:1440px;max-height:920px;width:auto;height:auto;object-fit:contain">
+    </span>
+  </slide-statement>
+</div>
+
+<script src="../deck.config.js"></script>
+<script src="../deck.js"></script>

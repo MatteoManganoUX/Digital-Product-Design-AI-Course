@@ -1,0 +1,42 @@
+<title>Template — slide-split</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300;0,400;0,600;0,700;0,800;1,400&display=swap">
+<link rel="stylesheet" href="../styles.css">
+
+<!--
+  ┌─────────────────────────────────────────────────────────┐
+  │ slide-split                                             │
+  │ 40% black left / 60% white right.                       │
+  │ Best for concepts with a concrete title + 4–5 details.  │
+  ├─────────────────────────────────────────────────────────┤
+  │ Attributes                                              │
+  │   label   eyebrow in the dark left column               │
+  │                                                         │
+  │ Slots                                                   │
+  │   left-title   heading in dark column                   │
+  │                use <span class="light"> for thin lines  │
+  │                                                         │
+  │ Children: <kv-row key="Label">value</kv-row>            │
+  │   key    short label (≤8 chars works best)              │
+  │   value  sentence or two; <strong> for emphasis         │
+  │   4 rows fills the slide comfortably                    │
+  └─────────────────────────────────────────────────────────┘
+-->
+
+<div class="deck">
+  <slide-split label="02 — LLM">
+    <span slot="left-title">
+      A machine that predicts
+      <span class="light">the next word.</span>
+      Very well.
+    </span>
+    <kv-row key="Training">Trained on hundreds of billions of words scraped from the web, books, and code. The task: predict the next token given all previous tokens. Repeated billions of times.</kv-row>
+    <kv-row key="Token">Not a word — a word piece. "skateboard" → "skate" + "board". Average token ≈ 4 characters. <strong>100,000 words ≈ 130,000 tokens.</strong></kv-row>
+    <kv-row key="Context">The model can only "see" a fixed window of text. Claude: ~200K tokens. GPT-4o: 128K. Outside that window, nothing exists.</kv-row>
+    <kv-row key="Temperature">A dial that controls randomness. Low = deterministic. High = creative and unreliable. Most production use stays at 0.3–0.7.</kv-row>
+  </slide-split>
+</div>
+
+<script src="../deck.config.js"></script>
+<script src="../deck.js"></script>

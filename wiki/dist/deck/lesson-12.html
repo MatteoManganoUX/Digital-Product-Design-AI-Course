@@ -1,0 +1,532 @@
+<meta charset="utf-8">
+<title>Lesson 12 — User test</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300;0,400;0,600;0,700;0,800;1,400&display=swap">
+<link rel="stylesheet" href="styles.css">
+
+<div class="deck">
+
+  <!-- 01 · COVER ──────────────────────────────────────────── -->
+  <slide-cover
+    lesson="Lesson 12"
+    bottom-text="User test — Run it, record it, learn from it, fix it.">
+    <span slot="headline">
+      <span class="light">Digital Product Design</span>
+      in the AI Era
+    </span>
+  </slide-cover>
+
+  <!-- 02 · AGENDA ───────────────────────────────────────── -->
+  <slide-agenda title="Tonight.">
+    <ag-item num="20 min" label="Test basics and the script" desc="Goal, tasks, users — and a script written with the AI"></ag-item>
+    <ag-item num="20 min" label="Write your script"          desc="Hands-on: generate it, review it, walk the path"></ag-item>
+    <ag-item num="20 min" label="The human test"             desc="How to run a session when everyone is online"></ag-item>
+    <ag-item num="30 min" label="Run it with a peer"         desc="Hands-on: test each other's prototype"></ag-item>
+    <ag-item num="15 min" label="The agent test"             desc="The same script, run by a browser agent"></ag-item>
+    <ag-item num="25 min" label="Run it with the agent"      desc="Hands-on: run it, collect the log"></ag-item>
+    <ag-item num="40 min" label="Report, backlog and fixes"  desc="Evidence in, findings out, fix and check"></ag-item>
+    <ag-item num="10 min" label="Wrap-up"                    desc="What a good result looks like, homework"></ag-item>
+  </slide-agenda>
+
+  <!-- 03 · THE PRINCIPLE ──────────────────────────────────── -->
+  <slide-statement label="12 — User test" source="Central principle">
+    <span slot="quote">
+      <span class="light" style="display:block;margin:0">A test is not finished when the session ends.</span>
+      It is finished when the fix is checked.
+    </span>
+  </slide-statement>
+
+  <!-- ═══════════════════════════════════════════════════════ -->
+  <!--  BLOCK 01 — TEST BASICS AND THE SCRIPT (THEORY)          -->
+  <!-- ═══════════════════════════════════════════════════════ -->
+
+  <!-- 04 · SECTION: TWO KINDS OF CHECKING ─────────────────── -->
+  <slide-section label="Section 01">
+    <span slot="title">Two kinds <span class="light">of checking.</span></span>
+    <span slot="desc">You have a prototype, a spec and a direction document. Before you put it in front of anyone, ask what you want to find out. Do we build what we wrote? Or can a person actually use it? They are different questions, and they need different tests.</span>
+  </slide-section>
+
+  <!-- 05 · SPEC CHECK OR USER TEST ────────────────────────── -->
+  <slide-split label="01 — Test basics and the script">
+    <span slot="left-title">
+      Spec check
+      <span class="light">or user test.</span>
+    </span>
+    <kv-row key="Spec check">Does it do what we wrote? <strong>You go through the spec, state by state, and tick it off.</strong></kv-row>
+    <kv-row key="User test">Can someone use it without help? <strong>You watch a person try, and you say nothing.</strong></kv-row>
+    <kv-row key="What each finds">The spec check finds <strong>missing and broken things</strong>. The user test finds <strong>confusing things</strong>.</kv-row>
+    <kv-row key="Tonight">We do both: <strong>a person tests the prototype, and an AI agent checks the same path.</strong></kv-row>
+  </slide-split>
+
+  <!-- 06 · THE FIVE DECISIONS ─────────────────────────────── -->
+  <slide-list label="01 — Test basics and the script" columns="2">
+    <span slot="title">Five decisions <span class="light">before you start.</span></span>
+    <li><strong>Goal</strong> One question the test must answer. "Can a commuter see if the 08:12 is late?"</li>
+    <li><strong>Tasks</strong> Three to five. Each one is something a real user would want to do.</li>
+    <li><strong>Users</strong> Three to five people in a real test. Tonight: one peer and one agent.</li>
+    <li><strong>Timing</strong> About 12 minutes per session. Short enough to stay focused.</li>
+    <li><strong>What you record</strong> Screen, voice, transcript, your notes with the time.</li>
+    <li><strong>What success is</strong> Decided before the test, task by task. Not after.</li>
+  </slide-list>
+
+  <!-- 07 · A GOOD TASK ────────────────────────────────────── -->
+  <slide-split label="01 — Test basics and the script">
+    <span slot="left-title">
+      What makes
+      <span class="light">a good task.</span>
+    </span>
+    <kv-row key="A scenario">&ldquo;You are at the station and want to know if your 08:12 is on time.&rdquo; <strong>Not: &ldquo;Click the delay badge.&rdquo;</strong></kv-row>
+    <kv-row key="No hints">Don't use the names of buttons or screens. <strong>If the task says where to click, you are testing nothing.</strong></kv-row>
+    <kv-row key="One success">What counts as done, written before the test. <strong>Task by task.</strong></kv-row>
+    <kv-row key="Short">Four tasks fit in 12 minutes. <strong>A short test done well beats a long one done badly.</strong></kv-row>
+  </slide-split>
+
+  <!-- 08 · WHAT THE AI NEEDS ──────────────────────────────── -->
+  <slide-split label="01 — Test basics and the script">
+    <span slot="left-title">
+      A script that
+      <span class="light">knows the code.</span>
+    </span>
+    <kv-row key="The repo">The components, screens and routes. <strong>So tasks follow paths that exist.</strong></kv-row>
+    <kv-row key="The spec">Every feature and state. <strong>So nothing the product promises is left untested.</strong></kv-row>
+    <kv-row key="DESIGN.md">Tone and wording. <strong>So the script speaks like your product.</strong></kv-row>
+    <kv-row key="The goal">The one question the test must answer. <strong>Without it, the script tests everything and nothing.</strong></kv-row>
+    <kv-row key="The users">Who they are, what they know. <strong>So the scenarios sound real.</strong></kv-row>
+  </slide-split>
+
+  <!-- 09 · ANATOMY OF A SCRIPT ────────────────────────────── -->
+  <slide-split label="01 — Test basics and the script">
+    <span slot="left-title">
+      Anatomy
+      <span class="light">of a script.</span>
+    </span>
+    <kv-row key="Intro">What you'll say before: <strong>"We test the product, not you. Think aloud."</strong></kv-row>
+    <kv-row key="Tasks">Three to five scenarios. <strong>No names of buttons, no hints.</strong></kv-row>
+    <kv-row key="Expected path">The screens and components a successful user goes through. <strong>This is where the AI's knowledge of the code helps.</strong></kv-row>
+    <kv-row key="Success">What counts as done, per task. <strong>Written before the test.</strong></kv-row>
+    <kv-row key="Follow-up">Two or three questions for the end: <strong>"What did you expect to happen?"</strong></kv-row>
+  </slide-split>
+
+  <!-- 10 · ONE PROMPT, TWO WAYS ───────────────────────────── -->
+  <slide-split label="01 — Test basics and the script">
+    <span slot="left-title">
+      One prompt,
+      <span class="light">two ways.</span>
+    </span>
+    <kv-row key="Vague">&ldquo;Write a usability test for my app.&rdquo; <strong>You get a generic script that could be about any app.</strong></kv-row>
+    <kv-row key="Scoped">&ldquo;Read the repo and the spec. Write a 12-minute script, four tasks, for a commuter checking train delays. Cover the &lsquo;cancelled&rsquo; state. Don't name any button.&rdquo;</kv-row>
+    <kv-row key="Output">Ask for each task with its <strong>expected path in components and its success criterion</strong>.</kv-row>
+    <kv-row key="Why">The more the prompt says about the product, <strong>the more the script is about your product</strong>.</kv-row>
+  </slide-split>
+
+  <!-- ═══════════════════════════════════════════════════════ -->
+  <!--  HANDS-ON 01 — WRITE YOUR SCRIPT                         -->
+  <!-- ═══════════════════════════════════════════════════════ -->
+
+  <!-- 11 · BURST ──────────────────────────────────────────── -->
+  <slide-burst label="Hands-on 01">
+    <span slot="title"><span class="light">Write your script.</span> Twenty minutes.</span>
+    <span slot="desc">Give the agent your repo, your spec and one goal. Let it draft the script. Then read every task like a tester would, and walk the path yourself before anyone else does.</span>
+  </slide-burst>
+
+  <!-- 12 · STEPS ──────────────────────────────────────────── -->
+  <slide-list label="Hands-on 01 — task">
+    <span slot="title">The script, <span class="light">step by step.</span></span>
+    <li><strong>01 — Goal.</strong> Write the one question your test must answer. One sentence.</li>
+    <li><strong>02 — Prompt.</strong> Give the agent the repo, the spec, DESIGN.md and the goal. Ask for four tasks, each with its expected path and success criterion. <code>prompt-01-script.md</code></li>
+    <li><strong>03 — Review.</strong> Does a task give the answer away? Is every important state covered? Does it fit in 12 minutes? Rewrite what doesn't.</li>
+    <li><strong>04 — Walk the path.</strong> Open your own prototype and follow the expected path once. If you get stuck, so will the tester.</li>
+    <li><strong>05 — Save.</strong> Put the script in the repo as <code>test/script.md</code>. Commit.</li>
+  </slide-list>
+
+  <slide-prompt label="Hands-on 01 — prompt-01-script.md">
+    <span slot="title">The prompt: <span class="light">write the script.</span></span>
+<pre style="font-size:22px">Context: AGENTS.md, the spec, DESIGN.md and the repo.
+
+GOAL OF THE TEST (mine, don't change it):
+[One sentence. Example: "Can a commuter see in under 10 seconds
+whether their train is late or cancelled?"]
+
+TASK — write a user test script, saved as test/script.md.
+
+Structure:
+1. Intro — what the moderator says before the test, 4 sentences.
+   Say that we test the product, not the person, and ask them to
+   think aloud.
+2. Four tasks. Each one is a short scenario a real user would
+   have ("You are at the station and want to know..."). For each:
+   - the scenario text, as the moderator reads it
+   - the expected path: the screens and components a successful
+     user goes through (use the real names from the repo)
+   - the success criterion: what counts as done
+3. Follow-up — three questions for the end.</pre>
+<pre style="font-size:22px">RULES:
+- 12 minutes in total, tester speaking aloud.
+- Never name a button, a screen or a component in the scenario
+  text. The task must not give the answer.
+- Cover at least one non-happy state from the spec (delayed,
+  cancelled, empty or error).
+- Only paths that exist in the code. If the spec promises
+  something that isn't built, list it separately as "not
+  testable yet" — don't write a task for it.
+- Don't change any file except test/script.md.</pre>
+  </slide-prompt>
+
+  <!-- ═══════════════════════════════════════════════════════ -->
+  <!--  BLOCK 02 — THE HUMAN TEST (THEORY)                      -->
+  <!-- ═══════════════════════════════════════════════════════ -->
+
+  <!-- 13 · SECTION ────────────────────────────────────────── -->
+  <slide-section variant="light" label="Section 02">
+    <span slot="title">Watch, <span class="light">don't help.</span></span>
+    <span slot="desc">A person is going to use your prototype. The hardest part is not the setup: it's staying quiet while they struggle with something you find obvious. That struggle is exactly what you are here to see.</span>
+  </slide-section>
+
+  <!-- 14 · TESTING ONLINE ─────────────────────────────────── -->
+  <slide-flow label="02 — The human test">
+    <span slot="title">Testing when <span style="font-weight:300">everyone is online.</span></span>
+    <flow-step num="01" name="Host"     label="One link">Your prototype is online at its own link. Nothing to install, nothing to send.</flow-step>
+    <flow-step num="02" name="Open"     label="Tester's device">The tester opens the link on their own computer or phone. They never see the code.</flow-step>
+    <flow-step num="03" name="Share"    label="Screen + voice">The tester shares their screen and thinks aloud. The moderator watches.</flow-step>
+    <flow-step num="04" name="Record"   label="Transcript">The call is recorded and transcribed. That file is your evidence.</flow-step>
+  </slide-flow>
+
+  <!-- 15 · ROLES AND CONSENT ──────────────────────────────── -->
+  <slide-3col label="02 — The human test">
+    <span slot="title">Three roles, <span class="light">one rule.</span></span>
+    <col-item tag="Moderator">
+      <h3>The builder</h3>
+      <p>Reads the intro, gives the tasks, takes notes with the time. Doesn't help and doesn't explain.</p>
+    </col-item>
+    <col-item tag="Tester">
+      <h3>Your peer</h3>
+      <p>Does the tasks and says what they think. They are not being tested: the product is.</p>
+    </col-item>
+    <col-item tag="The rule">
+      <h3>Ask before you record</h3>
+      <p>A recording has a person's voice and screen. Say what it's for, keep it for the course only, delete it afterwards.</p>
+    </col-item>
+  </slide-3col>
+
+  <!-- 16 · MODERATING ─────────────────────────────────────── -->
+  <slide-split label="02 — The human test">
+    <span slot="left-title">
+      How to
+      <span class="light">moderate.</span>
+    </span>
+    <kv-row key="Say">&ldquo;What are you thinking?&rdquo; &ldquo;What did you expect?&rdquo; <strong>Questions that open, never questions that lead.</strong></kv-row>
+    <kv-row key="Don't say">&ldquo;Click there.&rdquo; &ldquo;It's actually&hellip;&rdquo; <strong>No hints, no explaining, no defending the design.</strong></kv-row>
+    <kv-row key="Silence">If they are stuck, wait. <strong>The silence is data: note the time.</strong></kv-row>
+    <kv-row key="Notes">One line each time they hesitate, go the wrong way or give up. <strong>With the minute.</strong></kv-row>
+    <kv-row key="Gave up?">Move on to the next task. <strong>A task they can't do is a finding, not a failure.</strong></kv-row>
+  </slide-split>
+
+  <!-- ═══════════════════════════════════════════════════════ -->
+  <!--  HANDS-ON 02 — RUN THE HUMAN TEST                        -->
+  <!-- ═══════════════════════════════════════════════════════ -->
+
+  <!-- 17 · BURST ──────────────────────────────────────────── -->
+  <slide-burst label="Hands-on 02">
+    <span slot="title"><span class="light">Run the test.</span> Thirty minutes.</span>
+    <span slot="desc">In pairs. One tests, one moderates, then you swap. Share the link, record the call, and keep quiet. Twelve minutes each.</span>
+  </slide-burst>
+
+  <!-- 18 · STEPS ──────────────────────────────────────────── -->
+  <slide-list label="Hands-on 02 — task">
+    <span slot="title">The session, <span class="light">step by step.</span></span>
+    <li><strong>01 — Set up.</strong> Pair up with a classmate. Send the link. Ask for consent, start recording and transcription.</li>
+    <li><strong>02 — Round one.</strong> One of you tests first. Twelve minutes. Read the intro, give the tasks, stay quiet, note the minute of every hesitation.</li>
+    <li><strong>03 — Swap.</strong> The other one tests. Same thing, roles reversed.</li>
+    <li><strong>04 — Collect.</strong> Save the transcript and your notes in the repo under <code>test/human/</code>.</li>
+  </slide-list>
+
+  <!-- ═══════════════════════════════════════════════════════ -->
+  <!--  BLOCK 03 — THE AGENT TEST (THEORY)                      -->
+  <!-- ═══════════════════════════════════════════════════════ -->
+
+  <!-- 20 · SECTION ────────────────────────────────────────── -->
+  <slide-section label="Section 03">
+    <span slot="title">A tester that <span class="light">never gets tired.</span></span>
+    <span slot="desc">You can't ask five friends to test again after every change. A browser agent can. It opens your prototype, follows the same script, and writes down everything it does. It's not a person, but it's available every time you fix something.</span>
+  </slide-section>
+
+  <!-- 21 · WHAT THE AGENT IS ──────────────────────────────── -->
+  <slide-split label="03 — The agent test">
+    <span slot="left-title">
+      A browser
+      <span class="light">agent.</span>
+    </span>
+    <kv-row key="What it is">A tool that drives a real browser: it opens pages, clicks, types and reads what's on screen. <strong>Playwright MCP, Claude in Chrome.</strong></kv-row>
+    <kv-row key="What it needs">Your script and your link. <strong>Nothing else.</strong></kv-row>
+    <kv-row key="What it gives back">A log of every step, screenshots, and any error on the page. <strong>That is its transcript.</strong></kv-row>
+    <kv-row key="The limit">It doesn't get confused like a person. <strong>It finds what breaks, not what confuses.</strong></kv-row>
+  </slide-split>
+
+  <!-- 22 · A PROMPT FOR THE AGENT ─────────────────────────── -->
+  <slide-split label="03 — The agent test">
+    <span slot="left-title">
+      A prompt for
+      <span class="light">the agent run.</span>
+    </span>
+    <kv-row key="Vague">&ldquo;Test my app.&rdquo; <strong>It will click around and tell you everything looks fine.</strong></kv-row>
+    <kv-row key="Scoped">&ldquo;Open this link. Follow test/script.md, one task at a time. Use only what a user would see. After each step, write what you did and what you saw.&rdquo;</kv-row>
+    <kv-row key="Log">Ask for a <strong>step-by-step log, with a screenshot at every problem</strong>, saved to a file.</kv-row>
+    <kv-row key="Bounds">Only your link. <strong>No sign-ins, no real data, no other sites.</strong></kv-row>
+  </slide-split>
+
+  <!-- 23 · HUMAN AND AGENT ────────────────────────────────── -->
+  <slide-split label="03 — The agent test">
+    <span slot="left-title">
+      Human
+      <span class="light">and agent.</span>
+    </span>
+    <kv-row key="The human">Shows <strong>what confuses</strong>: unclear wording, a button nobody sees, a wrong guess.</kv-row>
+    <kv-row key="The agent">Shows <strong>what breaks</strong>: a dead end, a button that does nothing, an error on the page.</kv-row>
+    <kv-row key="Together">What both hit is <strong>almost certainly real</strong>. What only one hits is worth a second look.</kv-row>
+    <kv-row key="The use">The agent is <strong>cheap to run again</strong>. After every fix, it tells you if the fix held.</kv-row>
+  </slide-split>
+
+  <!-- ═══════════════════════════════════════════════════════ -->
+  <!--  HANDS-ON 03 — RUN THE AGENT TEST                        -->
+  <!-- ═══════════════════════════════════════════════════════ -->
+
+  <!-- 24 · BURST ──────────────────────────────────────────── -->
+  <slide-burst label="Hands-on 03">
+    <span slot="title"><span class="light">Run the agent.</span> Twenty-five minutes.</span>
+    <span slot="desc">Same script, same link, now with the agent. Let it run, watch what it does, and keep the log. Then put its findings next to the notes from your human session.</span>
+  </slide-burst>
+
+  <!-- 25 · STEPS ──────────────────────────────────────────── -->
+  <slide-list label="Hands-on 03 — task">
+    <span slot="title">The agent run, <span class="light">step by step.</span></span>
+    <li><strong>01 — Set up.</strong> Open the agent. Give it test/script.md and your link, with the bounds. <code>prompt-02-agent-run.md</code></li>
+    <li><strong>02 — Run.</strong> Let it go through the tasks. Watch: where does it hesitate, retry or fail?</li>
+    <li><strong>03 — Collect.</strong> Save the log and the screenshots under <code>test/agent/</code>.</li>
+    <li><strong>04 — Your note.</strong> Put the log next to your human notes: what did both find, what only one? Then write <code>test/insights.md</code> — what surprised you, what you think is going on, what you would change. Your own words. <code>insights-template.md</code></li>
+  </slide-list>
+
+  <slide-prompt label="Hands-on 03 — prompt-02-agent-run.md">
+    <span slot="title">The prompt: <span class="light">run the agent.</span></span>
+<pre style="font-size:22px">You are a test user. You only know what is on screen.
+
+Open this link: [YOUR LINK]
+Follow test/script.md, one task at a time.
+
+For each task:
+1. Read only the scenario text. Do not read the expected path
+   or the success criterion until the task is finished.
+2. Do the task using only what you can see and click, like a
+   user would. Do not look at the source code.
+3. After every step, write one line: what you did, what you saw.
+4. If you get stuck, try twice more in a different way, then
+   stop the task and write "BLOCKED" with the reason.
+5. At every problem (dead end, nothing happens, an error, a
+   confusing label), take a screenshot.
+6. At the end of the task, write PASS or FAIL against the
+   success criterion.</pre>
+<pre style="font-size:22px">BOUNDS:
+- Only open the link above. No other sites.
+- Don't sign in anywhere and don't enter real personal data.
+- Don't change any file in the repo.
+
+OUTPUT:
+- test/agent/log.md — the step-by-step log, in order, with the
+  task number on each line.
+- test/agent/screenshots/ — one file per problem, named
+  task-step-short-description.png.
+- At the top of log.md: date, link, which script version.</pre>
+  </slide-prompt>
+
+  <!-- ═══════════════════════════════════════════════════════ -->
+  <!--  BLOCK 04 — REPORT, BACKLOG AND FIXES                    -->
+  <!-- ═══════════════════════════════════════════════════════ -->
+
+  <!-- 26 · WHAT GOES IN ───────────────────────────────────── -->
+  <slide-flow label="04 — Report, backlog and fixes">
+    <span slot="title">Evidence in, <span style="font-weight:300">findings out.</span></span>
+    <flow-step num="01" name="Transcript" label="Human">The recording, as text, with the time.</flow-step>
+    <flow-step num="02" name="Agent log"  label="Machine">The steps, the errors, the places it got stuck.</flow-step>
+    <flow-step num="03" name="Your note"  label="Designer">What you saw, what surprised you, what you think is going on. Your judgement leads the analysis.</flow-step>
+    <flow-step num="04" name="Spec + code" label="The product">What the product promises, and where each screen and component lives.</flow-step>
+    <flow-step num="05" name="Report"     label="Out">Findings with evidence, location and severity — ordered by what you think matters.</flow-step>
+  </slide-flow>
+
+  <!-- 27 · A FINDING YOU CAN ACT ON ───────────────────────── -->
+  <slide-split label="04 — Report, backlog and fixes">
+    <span slot="left-title">
+      A finding you
+      <span class="light">can act on.</span>
+    </span>
+    <kv-row key="What happened">&ldquo;The tester looked for the delay for 40 seconds.&rdquo;</kv-row>
+    <kv-row key="Evidence">A quote and a time: <strong>&ldquo;Where is it? &hellip;&rdquo; at 03:12</strong>. <strong>No quote, no finding.</strong></kv-row>
+    <kv-row key="Where">The component and the spec section: <strong><code>&lt;delay-badge&gt;</code>, spec §4 Delays</strong>.</kv-row>
+    <kv-row key="Severity">Blocks the task, slows it, or is only a detail. <strong>Decided by the task, not by taste.</strong></kv-row>
+    <kv-row key="Kind">Structural (the idea is wrong) or surface (the wording or style is). <strong>They go to different places.</strong></kv-row>
+  </slide-split>
+
+  <!-- 28 · THE BACKLOG ────────────────────────────────────── -->
+  <slide-split label="04 — Report, backlog and fixes">
+    <span slot="left-title">
+      The
+      <span class="light">backlog.</span>
+    </span>
+    <kv-row key="One ticket">One finding, one ticket. <strong>With the evidence and the spec section attached.</strong></kv-row>
+    <kv-row key="This cycle">Blocks a task, and quick to fix. <strong>Do these first.</strong></kv-row>
+    <kv-row key="Later">Small, or big and risky. <strong>Write it down, don't forget it.</strong></kv-row>
+    <kv-row key="The order">Severity first, then effort. <strong>A small fix to a blocking problem comes before anything else.</strong></kv-row>
+    <kv-row key="The spec">If the test shows the spec was wrong or silent, <strong>update the spec as well as the code</strong>.</kv-row>
+  </slide-split>
+
+  <!-- 29 · FIX AND CHECK ──────────────────────────────────── -->
+  <slide-flow label="04 — Report, backlog and fixes">
+    <span slot="title">Fix, then <span style="font-weight:300">check.</span></span>
+    <flow-step num="01" name="Pick"    label="Top one or two">Take the first tickets from this cycle's list.</flow-step>
+    <flow-step num="02" name="Fix"     label="On a branch">The agent applies the fix, with a scope: this ticket, these files, nothing else.</flow-step>
+    <flow-step num="03" name="Review"  label="The diff">Read what changed. Only what the ticket asked for.</flow-step>
+    <flow-step num="04" name="Re-run"  label="Same script">The agent runs the script again. The problem is gone, and nothing else broke.</flow-step>
+  </slide-flow>
+
+  <!-- 30 · BURST ──────────────────────────────────────────── -->
+  <slide-burst label="Hands-on 04">
+    <span slot="title"><span class="light">Report and fix.</span> Thirty minutes.</span>
+    <span slot="desc">Give the AI everything you collected tonight and ask for the report. Check it against the evidence, sort it into a backlog, then fix the top ticket and run the agent again.</span>
+  </slide-burst>
+
+  <!-- 31 · STEPS ──────────────────────────────────────────── -->
+  <slide-list label="Hands-on 04 — task">
+    <span slot="title">Report and fix, <span class="light">step by step.</span></span>
+    <li><strong>01 — Report.</strong> Give the AI the transcript, the agent log, <strong>your insights note</strong>, the spec and the code. Ask for findings with evidence, location and severity — checked against your ideas. <code>prompt-03-report.md</code></li>
+    <li><strong>02 — Check it.</strong> Every finding has a quote or a log line? Is the location real? Delete what you can't find in the evidence.</li>
+    <li><strong>03 — Backlog.</strong> One ticket per finding. Sort into this cycle and later. <code>prompt-04-backlog-fix.md</code>, Prompt A</li>
+    <li><strong>04 — Fix.</strong> Apply the top fix on a branch, with a scope. Read the diff. <code>prompt-04-backlog-fix.md</code>, Prompt B</li>
+    <li><strong>05 — Re-run.</strong> The agent runs the same script again. Note what changed. Update the CHANGELOG. <code>prompt-02-agent-run.md</code> + Prompt C</li>
+  </slide-list>
+
+  <slide-prompt label="Hands-on 04 — prompt-03-report.md">
+    <span slot="title">The prompt: <span class="light">the report.</span></span>
+<pre style="font-size:17px">Context: the spec, DESIGN.md, the repo, test/script.md,
+test/human/transcript.md, test/human/notes.md,
+test/agent/log.md and test/insights.md.
+
+test/insights.md is the designer's own note. It leads the
+analysis: read it first. Its ideas decide what to look at and
+what to put first. It is not evidence by itself.
+
+TASK — write a test report, saved as test/report.md. Do not
+change any other file.
+
+For every finding, one row:
+# | what happened | evidence | where | severity | kind | source
+
+- what happened: one sentence, plain words.
+- evidence: a direct quote from the transcript with its
+  minute (e.g. "Where is it?" — 03:12), or the line of the agent
+  log. Without evidence there is no finding.
+- where: the component or file, and the spec section.
+- severity: BLOCKS the task / SLOWS it / DETAIL. Judge by what
+  happened in the task, not by taste.
+- kind: STRUCTURAL (the idea or the flow is wrong) or SURFACE
+  (wording, style, small fix).
+- source: HUMAN only / AGENT only / BOTH.
+- designer's note: which idea of test/insights.md this finding
+  confirms, contradicts or adds to. "—" if none.</pre>
+<pre style="font-size:17px">Then four short lists:
+0. The designer's ideas: for each idea in test/insights.md,
+   CONFIRMED / CONTRADICTED / NOT TESTED, with the finding #s
+   that show it. Quote the idea in the designer's own words.
+1. Tasks passed and failed, per task, for human and for agent.
+2. Where the human and the agent disagree.
+3. "Spec missing or unclear": things the test showed that the
+   spec doesn't say.
+
+RULES:
+- Only what the evidence shows. No "could be improved", no
+  suggestions from your own taste, no fixes yet.
+- If you cannot find a quote or a log line, do not write the row.
+- Order the findings by what the designer's note says matters,
+  then by severity.
+- If the evidence contradicts the note, say so plainly. Don't
+  bend the evidence to fit the idea, and don't drop the idea
+  because the evidence is thin: mark it NOT TESTED.
+- A strong finding with no match in the note is still a finding.
+  List it, flagged "not in the designer's note".</pre>
+  </slide-prompt>
+
+  <slide-prompt label="Hands-on 04 — prompt-04-backlog-fix.md">
+    <span slot="title">The prompt: <span class="light">backlog, fix, check.</span></span>
+<pre>PROMPT A — backlog
+
+Context: test/report.md, the spec and the repo.
+
+TASK — turn the report into a backlog, saved as test/backlog.md.
+Do not change any other file.
+
+One ticket per finding:
+ID | title | evidence (quote or log line) | where (file,
+component, spec section) | severity | effort (S / M / L) |
+cycle (NOW / LATER)
+
+RULES:
+- NOW = blocks a task AND effort S or M. Everything else LATER.
+- Order by severity first, then effort.
+- Keep the evidence from the report, word for word.
+- Add a section "Spec to update" with the findings that show a
+  spec rule was missing or wrong.</pre>
+<pre>PROMPT B — fix one ticket
+
+Context: test/backlog.md, the spec, DESIGN.md and the repo.
+
+TASK — fix ticket [ID] only, on a new branch named fix/[ID].
+
+SCOPE:
+- Files you may change: [list the files from the ticket].
+- Only the problem in the ticket. No refactoring, no style
+  changes, nothing else "while you're there".
+- Use the existing tokens and components. No raw values.
+
+REPORT when done: what you changed, in which file, which line,
+and why this change solves the evidence in the ticket.
+
+PROMPT C — check the fix
+
+(run prompt-02-agent-run.md again, then:)
+
+Compare test/agent/log.md with the log from before the fix.
+For ticket [ID]: is the problem gone? Did any other task change
+from PASS to FAIL? Answer in three lines.</pre>
+  </slide-prompt>
+
+  <!-- ═══════════════════════════════════════════════════════ -->
+  <!--  WRAP-UP                                                 -->
+  <!-- ═══════════════════════════════════════════════════════ -->
+
+  <!-- 32 · WHAT GOOD LOOKS LIKE ───────────────────────────── -->
+  <slide-3col label="12 — Wrap-up">
+    <span slot="title">What good looks like <span class="light">tonight.</span></span>
+    <col-item tag="Script">
+      <h3>Grounded in the code</h3>
+      <p>Tasks follow real paths. No task gives the answer away. Success is defined before the test.</p>
+    </col-item>
+    <col-item tag="Report">
+      <h3>Evidence, not opinion</h3>
+      <p>Every finding has a quote or a log line, a location and a severity. Led by your own note. Nothing invented.</p>
+    </col-item>
+    <col-item tag="Fix">
+      <h3>Checked, not assumed</h3>
+      <p>At least one fix applied, reviewed, and tested again with the same script.</p>
+    </col-item>
+  </slide-3col>
+
+  <!-- 33 · CLOSING ────────────────────────────────────────── -->
+  <slide-closing eyebrow="Digital Product Design in the AI Era — Lesson 12">
+    <span slot="title">Before <span class="light">next session.</span></span>
+    <closing-card label="Homework A">Finish the fixes from this cycle and run the agent script again. Write down what is fixed and what is left.</closing-card>
+    <closing-card label="Homework B">Run one more human session with a different tester. Compare it with tonight's report.</closing-card>
+    <closing-card label="Homework C">Update the spec and the CHANGELOG with what the test taught you. Next lesson: Release and final presentations.</closing-card>
+  </slide-closing>
+
+</div><!-- /deck -->
+
+<script src="deck.config.js"></script>
+<script src="deck.js"></script>

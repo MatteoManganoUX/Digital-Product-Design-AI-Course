@@ -1,0 +1,67 @@
+<title>Template — slide-3col</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300;0,400;0,600;0,700;0,800;1,400&display=swap">
+<link rel="stylesheet" href="../styles.css">
+
+<!--
+  ┌─────────────────────────────────────────────────────────┐
+  │ slide-3col                                              │
+  │ Comparison or taxonomy: three equal columns.            │
+  │ Two variants: light (white bg) and dark (black bg).     │
+  ├─────────────────────────────────────────────────────────┤
+  │ Attributes                                              │
+  │   variant   "light" (default) | "dark"                  │
+  │   label     eyebrow above the heading                   │
+  │                                                         │
+  │ Slots                                                   │
+  │   title     heading — use <span class="light"> for      │
+  │             weight contrast                             │
+  │                                                         │
+  │ Children: <col-item tag="Label">                        │
+  │   tag       small red label at top of column            │
+  │   content   <h3> for column title + <p> for body        │
+  │   Always use exactly 3 <col-item> children.             │
+  └─────────────────────────────────────────────────────────┘
+-->
+
+<div class="deck">
+
+  <!-- DARK variant — slide 1 -->
+  <slide-3col variant="dark" label="05 — 06 — Connected AI">
+    <span slot="title">Giving AI <span class="light">your knowledge.</span></span>
+    <col-item tag="RAG">
+      <h3>Retrieval-Augmented Generation</h3>
+      <p>At query time, relevant chunks of your documents are retrieved and injected into the prompt. The model answers using your material. Cheap, updatable, no fine-tuning required.</p>
+    </col-item>
+    <col-item tag="Fine-tuning">
+      <h3>Training on your domain</h3>
+      <p>The base model is retrained on your dataset. Absorbs your vocabulary and patterns permanently. Expensive, requires clean data, goes stale as content changes.</p>
+    </col-item>
+    <col-item tag="Document store">
+      <h3>Structured memory</h3>
+      <p>Markdown files, Notion pages, a wiki — structured knowledge outside the model that AI can be pointed at. The simplest and most maintainable option for a design team.</p>
+    </col-item>
+  </slide-3col>
+
+  <!-- LIGHT variant — slide 2 (→ arrow to navigate) -->
+  <slide-3col label="11 — Brief selection">
+    <span slot="title">Choose <span class="light">deliberately.</span></span>
+    <col-item tag="Brief A">
+      <h3>To be presented in class</h3>
+      <p>Context, scope, target users, constraints and the design challenge will be presented live. Notes available in the course repository after the session.</p>
+    </col-item>
+    <col-item tag="Brief B">
+      <h3>To be presented in class</h3>
+      <p>Each brief represents a real category of product design problem: a tool, a service, an information system. The challenge is the method, not the subject matter.</p>
+    </col-item>
+    <col-item tag="How to choose">
+      <h3>Work on what interests you</h3>
+      <p>Genuine interest produces better design decisions and more honest feedback loops. Pick something you want to understand deeply — you'll spend ten weeks with it.</p>
+    </col-item>
+  </slide-3col>
+
+</div>
+
+<script src="../deck.config.js"></script>
+<script src="../deck.js"></script>

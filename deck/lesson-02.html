@@ -1,0 +1,329 @@
+<meta charset="utf-8">
+<title>Lesson 02 — Ingestion</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300;0,400;0,600;0,700;0,800;1,400&display=swap">
+<link rel="stylesheet" href="styles.css">
+
+<div class="deck">
+
+  <!-- 01 · COVER ──────────────────────────────────────────── -->
+  <slide-cover
+    lesson="Lesson 02"
+    bottom-text="Ingestion — Human-led and AI-led research, the common format, and the knowledge base">
+    <span slot="headline">
+      <span class="light">Digital Product Design</span>
+      in the AI Era
+    </span>
+  </slide-cover>
+
+  <!-- 02 · AGENDA ─────────────────────────────────────────── -->
+  <slide-agenda title="Tonight.">
+    <ag-item num="40 min" label="Research with AI"  desc="Lesson — two modes, AI's reach and limits"></ag-item>
+    <ag-item num="30 min" label="Hands-on 01"        desc="Plan your research — thirty minutes"></ag-item>
+    <ag-item num="10 min" label="Break"              desc="Ten minutes"></ag-item>
+    <ag-item num="30 min" label="Format &amp; workflow" desc="Lesson — markdown, note anatomy, materials"></ag-item>
+    <ag-item num="15 min" label="Knowledge base"     desc="Lesson — RAG, the LLM wiki, the data layer"></ag-item>
+    <ag-item num="30 min" label="Hands-on 02"        desc="Run it, record it — thirty minutes"></ag-item>
+    <ag-item num="10 min" label="Tool selection"    desc="Lesson — reflection on what you just used"></ag-item>
+    <ag-item num="15 min" label="Wrap-up"            desc="What good looks like, homework"></ag-item>
+  </slide-agenda>
+
+  <!-- 03 · THE PRINCIPLE ──────────────────────────────────── -->
+  <slide-statement label="02 — Ingestion" source="Central principle">
+    <span slot="quote">
+      Research quality depends on how evidence is collected, structured and made retrievable —
+      <span class="light">not on how much material AI can process.</span>
+    </span>
+  </slide-statement>
+
+  <!-- ═══════════════════════════════════════════════════════ -->
+  <!--  BLOCK 01 — RESEARCH WITH AI                            -->
+  <!-- ═══════════════════════════════════════════════════════ -->
+
+  <!-- 04 · SECTION: RESEARCH WITH AI ───────────────────────── -->
+  <slide-section label="Section 01">
+    <span slot="title">Research <span class="light">with AI.</span></span>
+    <span slot="desc">The two modes of research, and where AI supports, leads, or stays out. Not all research benefits equally from AI — pretending otherwise leads to collecting worse, not better.</span>
+  </slide-section>
+
+  <!-- 05 · TWO MODES, TWO ROLES ────────────────────────────── -->
+  <slide-split label="01 — Research with AI">
+    <span slot="left-title">
+      Two modes.
+      <span class="light">Two roles.</span>
+    </span>
+    <kv-row key="Human-led">Interviews, observation, workshops — side by side with the people who will use the product. Presence, trust, reading a hesitation. AI stays in a <strong>supporting role</strong>: transcription, first-pass organising — never conducting the interaction.</kv-row>
+    <kv-row key="AI-led">Desk research, competitive analysis, trend mapping — moving through volumes of published material no researcher could read in full within a project's time. Here AI <strong>leads</strong>: a person steers the direction and critically evaluates the results.</kv-row>
+    <kv-row key="The output">Neither mode is better. The point is that both converge on <strong>the same output format</strong> — or the result is two archives speaking different languages.</kv-row>
+    <kv-row key="The rule">Human-led where presence matters. AI-led where volume matters. Never AI conducting the interaction; never a human doing a machine's reading.</kv-row>
+  </slide-split>
+
+  <!-- 06 · WHAT AI CAN DO IN RESEARCH ──────────────────────── -->
+  <slide-list label="01 — Research with AI" columns="2">
+    <span slot="title">What AI can do <span class="light">in research.</span></span>
+    <li><strong>Transcription.</strong> Interviews and field recordings, verbatim, in minutes — speakers separated, timestamps included.</li>
+    <li><strong>Summarisation.</strong> Long documents compressed to their load-bearing points, ready to become notes.</li>
+    <li><strong>Clustering and patterns.</strong> Recurring themes surfaced across ten transcripts — or a hundred open survey responses.</li>
+    <li><strong>Desk research.</strong> Competitive analysis, industry reports, market overviews — with citations to check.</li>
+    <li><strong>Trend mapping.</strong> Signals across sources assembled into a landscape, not a list.</li>
+    <li><strong>Translation.</strong> Multilingual sources read and compared in a single pass.</li>
+    <li><strong>Response coding.</strong> Open-ended survey answers classified and quantified, consistently.</li>
+    <li><strong>Retrieval.</strong> Your own accumulated archive, queried on a single precise point.</li>
+  </slide-list>
+
+  <!-- 07 · WHAT AI CANNOT DO ───────────────────────────────── -->
+  <slide-list variant="dark" label="01 — Research with AI">
+    <span slot="title">What AI <span class="light">cannot do.</span></span>
+    <li><strong>Conduct the interaction.</strong> An interview is a relationship, not a questionnaire — it is built in the room, not in the transcript.</li>
+    <li><strong>Build trust.</strong> The reason someone shares what they would never write in a form.</li>
+    <li><strong>Read hesitation.</strong> The pause before an answer — and the answer that changes when the question is rephrased.</li>
+    <li><strong>Notice what wasn't said.</strong> What a person avoids is data. Only a present researcher sees it.</li>
+    <li><strong>Collect in the field.</strong> These are structural limits of qualitative research — not limitations better models will eventually overcome.</li>
+  </slide-list>
+
+  <!-- 08 · THE ACTIVITIES, BRIEFLY ─────────────────────────── -->
+  <slide-list label="01 — Research with AI">
+    <span slot="title">The activities, <span class="light">briefly.</span></span>
+    <li><strong>Not a methods course.</strong> Just the minimum vocabulary — these are the containers your data layer expects to exist.</li>
+    <li><strong>Research plan.</strong> What you will investigate: questions, methods, who you talk to, and when. One page, committed as <code style="font-size:.85em;background:rgba(0,0,0,.06);padding:.15em .4em;border-radius:3px">plan.md</code>.</li>
+    <li><strong>Scripts and guides.</strong> The discussion guide for an interview; the checklist for an observation or a mystery shop.</li>
+    <li><strong>Consent and recruiting.</strong> Who you talk to, why, and with what permission — recorded, not assumed.</li>
+    <li><strong>Field documents.</strong> The templates you fill in while collecting. Tonight you build one of them: the research note.</li>
+  </slide-list>
+
+  <!-- 09 · HANDS-ON 01 ──────────────────────────────────────── -->
+  <slide-burst label="Hands-on 01">
+    <span slot="title"><span class="light">Hands-on.</span> Thirty minutes.</span>
+    <span slot="desc">Thirty minutes to plan your research — the two activities, the plan, the script. The steps are on the next slide. Work in your repository; commit as you go.</span>
+  </slide-burst>
+
+  <!-- 10 · HANDS-ON 01 — THE TASK ────────────────────────── -->
+  <slide-list label="Hands-on 01 — task">
+    <span slot="title">Plan <span class="light">your research.</span></span>
+    <li><strong>01 — Choose.</strong> For your brief: one human-led activity (interview, observation, workshop) and one AI-led (desk research, competitive analysis, trend mapping). One sentence each — what, who, why.</li>
+    <li><strong>02 — Plan.</strong> The research plan: questions, methods, who you talk to, and when. One page, committed as <code style="font-size:.85em;background:rgba(0,0,0,.06);padding:.15em .4em;border-radius:3px">plan.md</code>.</li>
+    <li><strong>03 — Script.</strong> The discussion guide or checklist for your human-led activity: the questions, the order, the consent line.</li>
+    <li><strong>04 — Commit.</strong> Push everything. The timestamp counts.</li>
+  </slide-list>
+
+  <!-- 11 · BREAK ────────────────────────────────────────────── -->
+  <slide-section label="Break">
+    <span slot="title">Ten <span class="light">minutes.</span></span>
+    <span slot="desc">With a committed research plan. Next: the common format, the research workflow, the knowledge base — and hands-on again.</span>
+  </slide-section>
+
+  <!-- ═══════════════════════════════════════════════════════ -->
+  <!--  BLOCK 02 — COMMON FORMAT                               -->
+  <!-- ═══════════════════════════════════════════════════════ -->
+
+  <!-- 12 · SECTION: ONE FORMAT ──────────────────────────────── -->
+  <slide-section variant="light" label="Section 02">
+    <span slot="title">One <span class="light">format.</span></span>
+    <span slot="desc">An interview conducted in person and a competitive benchmark conducted with AI start from radically different processes — but they need to end up recorded in the same format.</span>
+    <span slot="desc-right">Otherwise: two archives speaking different languages. Discursive transcripts on one side, generated summaries on the other — neither relatable to the other further down the line.</span>
+  </slide-section>
+
+  <!-- 13 · WHY MARKDOWN ────────────────────────────────────── -->
+  <slide-split label="02 — Common format">
+    <span slot="left-title">
+      Why
+      <span class="light">markdown.</span>
+    </span>
+    <kv-row key="Plain text">Readable by anyone, on any machine, without dedicated software. No proprietary format, no lock-in, no export step.</kv-row>
+    <kv-row key="Versionable">Diff-able and merge-able in git. Two researchers, one knowledge base, a traceable history of every change.</kv-row>
+    <kv-row key="Model-native">The text language models are trained on in enormous quantity. They read and write it natively — <strong>your notes are directly machine-actionable</strong>.</kv-row>
+    <kv-row key="The decision">Not an arbitrary choice. It is the one format that serves the human archive, the version control system, and the model at the same time.</kv-row>
+  </slide-split>
+
+  <!-- 14 · ANATOMY OF A RESEARCH NOTE ──────────────────────── -->
+  <slide-split label="02 — Common format">
+    <span slot="left-title">
+      Anatomy of
+      <span class="light">a research note.</span>
+    </span>
+    <kv-row key="Header">A metadata block — <strong>source, date, channel, method, confidence, tags</strong>. Non-negotiable, first thing in the file.</kv-row>
+    <kv-row key="Body">Plain prose, organised into distinct units — each with its own heading. <strong>One unit, one complete meaning.</strong></kv-row>
+    <kv-row key="Filename">The name carries the metadata that matters most: <code style="font-size:.85em;background:rgba(0,0,0,.06);padding:.15em .4em;border-radius:3px">2026-10-12-interview-metro-commuter.md</code>.</kv-row>
+    <kv-row key="One rule">Whatever the origin — an interview transcribed by you, or a summary generated by a model — <strong>what gets archived has the same structure</strong>. That is what makes both types uniform in the next stage.</kv-row>
+  </slide-split>
+
+  <!-- 15 · METADATA THAT SCALES ────────────────────────────── -->
+  <slide-list label="02 — Common format">
+    <span slot="title">Metadata that <span class="light">scales.</span></span>
+    <li><strong>Comparability.</strong> Every source answers the same questions — so notes with different origins can be read side by side.</li>
+    <li><strong>Retrieval.</strong> Queries filter by field, not by memory: channel, method, date, tag.</li>
+    <li><strong>Contradictions.</strong> New evidence that disagrees with old surfaces by field, at retrieval time — not when someone happens to notice.</li>
+    <li><strong>The point.</strong> The metadata header is the difference between a pile of files and a queryable data layer.</li>
+  </slide-list>
+
+  <!-- ═══════════════════════════════════════════════════════ -->
+  <!--  BLOCK 03 — RESEARCH WORKFLOW                           -->
+  <!-- ═══════════════════════════════════════════════════════ -->
+
+  <!-- 16 · SECTION: RESEARCH WORKFLOW ──────────────────────── -->
+  <slide-section label="Section 03">
+    <span slot="title">Every material, <span class="light">one treatment.</span></span>
+    <span slot="desc">Interviews, notes, documents, observation, shadowing, mystery shopping — different origins, one destination: the structured note. How each kind of material becomes one kind of data.</span>
+  </slide-section>
+
+  <!-- 17 · THE MATERIALS MAP ───────────────────────────────── -->
+  <slide-3col label="03 — Research workflow">
+    <span slot="title">The materials <span class="light">map.</span></span>
+    <col-item tag="In conversation">
+      <h3>Interviews</h3>
+      <p>A verbatim transcript, stored untouched in <code style="font-size:.85em">/raw</code> — never edited, never paraphrased. The structured note is derived from it: units of meaning, quotes with timestamps, confidence.</p>
+    </col-item>
+    <col-item tag="In the field">
+      <h3>Observation, shadowing, mystery shopping</h3>
+      <p>Field notes with episodes as units; shadowing logged as time-stamped sessions; mystery shopping as an experience log with the touchpoint sequence. The presence stays human — the note is still one note.</p>
+    </col-item>
+    <col-item tag="On paper">
+      <h3>Notes, documents, analytics</h3>
+      <p>Spontaneous notes use the same template, marked low confidence. Documents and analytics become sourced summary notes — with citations and a confidence grade, never raw dumps.</p>
+    </col-item>
+  </slide-3col>
+
+  <!-- 18 · THE IDEAL WORKFLOW WITH AI ──────────────────────── -->
+  <slide-flow label="03 — Research workflow">
+    <span slot="title">The workflow, <span class="light">with AI in the loop.</span></span>
+    <flow-step num="01" name="Plan"          label="Human">The research plan: questions, methods, who, when. Yours — the container everything else answers to.</flow-step>
+    <flow-step num="02" name="Collect"       label="Human">Interviews, observation, shadowing — or steering the AI-led desk brief. Presence, or direction.</flow-step>
+    <flow-step num="03" name="Transcribe &amp; structure" label="AI + review">Transcription and the first structured draft of the notes. Reviewed by you, line by line.</flow-step>
+    <flow-step num="04" name="Link"          label="AI">Cross-references between notes; tags unified; the network densifies.</flow-step>
+    <flow-step num="05" name="Ingest"        label="AI">index.md updated, the note enters the knowledge base — retrievable from now on.</flow-step>
+  </slide-flow>
+
+  <!-- 19 · TRANSCRIPTS ARE NOT NOTES ───────────────────────── -->
+  <slide-split label="03 — Research workflow">
+    <span slot="left-title">
+      A transcript
+      <span class="light">is not a note.</span>
+    </span>
+    <kv-row key="Two layers">The raw transcript is an <strong>artifact</strong>: stored verbatim, never edited. The structured note is a <strong>derived view</strong>: units, quotes with timestamps, confidence.</kv-row>
+    <kv-row key="Keep both">The transcript is the evidence — the note is the interpretation. When a later stage questions a finding, you go back to the transcript, not to your own summary.</kv-row>
+    <kv-row key="Never collapse">Merging the two means editing the evidence. Once a transcript is "cleaned", you no longer have data — <strong>you have an opinion with a date on it</strong>.</kv-row>
+  </slide-split>
+
+  <!-- ═══════════════════════════════════════════════════════ -->
+  <!--  BLOCK 04 — KNOWLEDGE BASE                              -->
+  <!-- ═══════════════════════════════════════════════════════ -->
+
+  <!-- 20 · SECTION: KNOWLEDGE BASE ─────────────────────────── -->
+  <slide-section variant="light" label="Section 04">
+    <span slot="title">From files to <span class="light">knowledge base.</span></span>
+    <span slot="desc">Recording data in a shared format is the necessary condition — not yet sufficient. The material needs to flow into a base that grows over time, instead of remaining a collection of isolated files nobody rereads once archived.</span>
+  </slide-section>
+
+  <!-- 21 · RAG OVER YOUR NOTES ─────────────────────────────── -->
+  <slide-split label="04 — Knowledge base">
+    <span slot="left-title">
+      RAG over
+      <span class="light">your notes.</span>
+    </span>
+    <kv-row key="What it does">Retrieval-Augmented Generation breaks documents into fragments and makes them retrievable in response to a query. The model answers using <strong>your material</strong> — not just training data.</kv-row>
+    <kv-row key="What it costs">Nothing extra to build. Markdown files, pointed at. Cheap, updatable, no retraining — the approach this course uses.</kv-row>
+    <kv-row key="The catch">Retrieval quality depends directly on collection-time structure. A well-formed unit returns <strong>whole</strong> — an arbitrary cut returns mid-sentence.</kv-row>
+  </slide-split>
+
+  <!-- 22 · THE LLM WIKI ────────────────────────────────────── -->
+  <slide-split label="04 — Knowledge base">
+    <span slot="left-title">
+      The
+      <span class="light">LLM wiki.</span>
+    </span>
+    <kv-row key="A network">A structured, cross-referenced set of collected notes — queried by a model on a single precise point, and updated incrementally as new research arrives.</kv-row>
+    <kv-row key="Nodes">Every note is a node connected to other nodes. <strong>Every update enriches the whole network.</strong></kv-row>
+    <kv-row key="Contradictions">Old and new data that disagree surface at the moment of retrieval — instead of hiding until someone happens to notice.</kv-row>
+  </slide-split>
+
+  <!-- 23 · A DATA LAYER THAT GROWS ────────────────────────── -->
+  <slide-list label="04 — Knowledge base" columns="2">
+    <span slot="title">A data layer that <span class="light">grows.</span></span>
+    <li><strong>One file per source.</strong> Never merge, never rewrite. New evidence is a new note.</li>
+    <li><strong>Naming.</strong> <code style="font-size:.85em;background:rgba(0,0,0,.06);padding:.15em .4em;border-radius:3px">YYYY-MM-DD-type-source.md</code> — the filename says when, what, from where.</li>
+    <li><strong>Folders.</strong> <code style="font-size:.85em;background:rgba(0,0,0,.06);padding:.15em .4em;border-radius:3px">/research/plan.md</code>, <code style="font-size:.85em;background:rgba(0,0,0,.06);padding:.15em .4em;border-radius:3px">/research/notes/</code>, <code style="font-size:.85em;background:rgba(0,0,0,.06);padding:.15em .4em;border-radius:3px">/research/transcripts/</code>, <code style="font-size:.85em;background:rgba(0,0,0,.06);padding:.15em .4em;border-radius:3px">/research/raw/</code> — one home per kind of material.</li>
+    <li><strong>index.md.</strong> The map: every note listed with type and status. Updated with every commit.</li>
+    <li><strong>Links.</strong> Notes cross-reference notes. The network densifies as it grows — that is the scalability.</li>
+    <li><strong>Constant metadata.</strong> The same header at 10 notes and at 200. Retrieval works because nothing about the shape changes.</li>
+  </slide-list>
+
+  <!-- 24 · HANDS-ON 02 ──────────────────────────────────────── -->
+  <slide-burst label="Hands-on 02">
+    <span slot="title"><span class="light">Hands-on.</span> Thirty minutes.</span>
+    <span slot="desc">Run your AI-led activity and record it properly — from desk research to a committed, sourced note inside the knowledge base. The steps are on the next slide.</span>
+  </slide-burst>
+
+  <!-- 25 · HANDS-ON 02 — THE TASK ────────────────────────── -->
+  <slide-list label="Hands-on 02 — task">
+    <span slot="title">Run it, <span class="light">record it.</span></span>
+    <li><strong>01 — Collect.</strong> Run your AI-led activity with your agent: desk research on your brief, at least five sources, citations kept.</li>
+    <li><strong>02 — Structure.</strong> One sourced note: metadata header, units with headings, confidence graded. Quotes where it matters.</li>
+    <li><strong>03 — Ingest.</strong> The right folder, the right name — <code style="font-size:.85em;background:rgba(0,0,0,.06);padding:.15em .4em;border-radius:3px">YYYY-MM-DD-type-source.md</code> — <code style="font-size:.85em;background:rgba(0,0,0,.06);padding:.15em .4em;border-radius:3px">index.md</code> updated, linked to <code style="font-size:.85em;background:rgba(0,0,0,.06);padding:.15em .4em;border-radius:3px">plan.md</code>.</li>
+    <li><strong>04 — Commit.</strong> Push. This note is homework B — already done.</li>
+  </slide-list>
+
+  <!-- ═══════════════════════════════════════════════════════ -->
+  <!--  BLOCK 05 — TOOL SELECTION                              -->
+  <!-- ═══════════════════════════════════════════════════════ -->
+
+  <!-- 26 · SECTION: TOOL SELECTION ────────────────────────── -->
+  <slide-section label="Section 05">
+    <span slot="title">Right tool, <span class="light">right task.</span></span>
+    <span slot="desc">There is no single right tool in absolute terms — the choice follows the nature of the task, not habit. And whatever produced the output, it converges into the common format regardless.</span>
+  </slide-section>
+
+  <!-- 27 · EXPLORATORY VS REASONING ────────────────────────── -->
+  <slide-split label="05 — Tool selection">
+    <span slot="left-title">
+      Exploratory
+      <span class="light">vs reasoning.</span>
+    </span>
+    <kv-row key="Exploratory">Web access, current sources, citations. The natural choice for desk research, competitive analysis, trend mapping — where the value is <strong>coverage</strong>.</kv-row>
+    <kv-row key="Reasoning">Long context, deep document analysis. The natural choice for ten transcripts in search of recurring patterns — where the value is <strong>depth</strong>.</kv-row>
+    <kv-row key="The rule">Task first, tool second. The wrong tool out of habit is a design decision — a bad one.</kv-row>
+    <kv-row key="Either way">No tool gets to invent its own archive. Every output ends in <strong>the same note format</strong>.</kv-row>
+  </slide-split>
+
+  <!-- 28 · SOURCE QUALITY AND CONFIDENCE ───────────────────── -->
+  <slide-list label="05 — Tool selection">
+    <span slot="title">Sources, <span class="light">confidence.</span></span>
+    <li><strong>Grade every source.</strong> Primary beats secondary beats blog post. The grade lives in the note's metadata.</li>
+    <li><strong>Record confidence.</strong> High, medium, low — a value, not an apology. <strong>A low-confidence note is an honest note.</strong></li>
+    <li><strong>Verify citations.</strong> Hallucinated references are indistinguishable from real ones until you check them. Every AI-sourced claim gets clicked.</li>
+    <li><strong>Trace claims.</strong> A finding without a source link is an opinion. The chain: claim → note → source.</li>
+  </slide-list>
+
+  <!-- ═══════════════════════════════════════════════════════ -->
+  <!--  BLOCK 06 — WRAP-UP                                      -->
+  <!-- ═══════════════════════════════════════════════════════ -->
+
+  <!-- 29 · WHAT GOOD LOOKS LIKE TONIGHT ────────────────────── -->
+  <slide-3col label="06 — Wrap-up">
+    <span slot="title">What good looks like <span class="light">tonight.</span></span>
+    <col-item tag="Plan">
+      <h3>A committed research plan</h3>
+      <p>Questions, methods, timeline — one page. Not a document about doing research: the container your data layer expects to exist.</p>
+    </col-item>
+    <col-item tag="Notes">
+      <h3>Two notes, one format</h3>
+      <p>A human-led note and an AI-led note — different origins, identical structure: metadata, units, confidence. Read side by side, they rhyme.</p>
+    </col-item>
+    <col-item tag="Data layer">
+      <h3>A shape that scales</h3>
+      <p>Folders, naming, index. The next hundred notes slot in without changing anything about the shape.</p>
+    </col-item>
+  </slide-3col>
+
+  <!-- 30 · CLOSING ────────────────────────────────────────── -->
+  <slide-closing eyebrow="Digital Product Design in the AI Era — Lesson 02">
+    <span slot="title">Before <span class="light">next session.</span></span>
+    <closing-card label="Homework A">Complete the human-led activity around your brief. Commit the verbatim transcript to <code style="font-size:.85em">/research/raw</code> and the derived structured note to <code style="font-size:.85em">/research/notes</code> — same template, honest confidence.</closing-card>
+    <closing-card label="Homework B">Verify the AI-led note from tonight's hands-on: citations checked one by one, confidence honest, every claim traceable to a source. Extend it if your desk research ran thin.</closing-card>
+    <closing-card label="Homework C">Tidy the knowledge base: plan.md, index.md, the folder skeleton — every note linked, low confidence marked, not hidden. Next lesson: Research Lab — we work on your material.</closing-card>
+  </slide-closing>
+
+</div><!-- /deck -->
+
+<script src="deck.config.js"></script>
+<script src="deck.js"></script>

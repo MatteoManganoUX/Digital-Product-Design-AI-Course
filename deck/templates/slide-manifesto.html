@@ -1,0 +1,36 @@
+<title>Template — slide-manifesto</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300;0,400;0,600;0,700;0,800;1,400&display=swap">
+<link rel="stylesheet" href="../styles.css">
+
+<!--
+  ┌─────────────────────────────────────────────────────────┐
+  │ slide-manifesto                                         │
+  │ Numbered principles or rules. Black background.         │
+  │ Use for conceptual frameworks and design positions.     │
+  ├─────────────────────────────────────────────────────────┤
+  │ Attributes                                              │
+  │   label   eyebrow                                       │
+  │                                                         │
+  │ Children: <mn-item>                                     │
+  │   num     roman numeral or short code (I, II, A, B…)   │
+  │   title   the principle, written as a complete sentence │
+  │   content optional explanatory sentence inside the tag  │
+  │                                                         │
+  │ 4 items fills the slide. Leave content empty for a      │
+  │ more minimal, punchy layout.                            │
+  └─────────────────────────────────────────────────────────┘
+-->
+
+<div class="deck">
+  <slide-manifesto label="07 — Method">
+    <mn-item num="I"   title="The method is agnostic. The tool choice is not.">A method describes what goes in and what must come out at each stage — not which tool makes it happen. Atomic Design survived Sketch → Figma for exactly this reason.</mn-item>
+    <mn-item num="II"  title="Every artifact must be traceable.">Research data doesn't have to be interpreted once and then abandoned. It can be progressively transformed — staying traceable from a raw interview to a shipped component.</mn-item>
+    <mn-item num="III" title="Different stages need different capabilities.">A model built for deep reasoning over documents is not the right choice for generating visual assets. Using the wrong tool out of habit is a design decision — a bad one.</mn-item>
+    <mn-item num="IV"  title="You can now build your own tools.">Until recently, building a custom work tool required skills most designers didn't have time to acquire. A clear understanding of your own process is enough to start.</mn-item>
+  </slide-manifesto>
+</div>
+
+<script src="../deck.config.js"></script>
+<script src="../deck.js"></script>

@@ -1,0 +1,38 @@
+<title>Template — slide-closing</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300;0,400;0,600;0,700;0,800;1,400&display=swap">
+<link rel="stylesheet" href="../styles.css">
+
+<!--
+  ┌─────────────────────────────────────────────────────────┐
+  │ slide-closing                                           │
+  │ Last slide of every lesson. Black background.           │
+  │ Always ends with three homework/action cards.           │
+  ├─────────────────────────────────────────────────────────┤
+  │ Attributes                                              │
+  │   eyebrow   small label at top e.g. "Lesson 01 — …"    │
+  │                                                         │
+  │ Slots                                                   │
+  │   title     big heading — use <span class="light"> for  │
+  │             the thin-weight second line                 │
+  │                                                         │
+  │ Children: <closing-card>                                │
+  │   label     small red label e.g. "Homework A"           │
+  │   content   one or two sentences describing the task    │
+  │   Always provide exactly 3 <closing-card> children      │
+  │   for the three-column layout to fill correctly.        │
+  └─────────────────────────────────────────────────────────┘
+-->
+
+<div class="deck">
+  <slide-closing eyebrow="Digital Product Design in the AI Era — Lesson 01">
+    <span slot="title">Before <span class="light">next session.</span></span>
+    <closing-card label="Homework A">GitHub account + IDE + Claude Code installed and connected to your repository. First commit pushed.</closing-card>
+    <closing-card label="Homework B">Brief chosen. Write three sentences: who the user is, what the core problem is, and why it interests you.</closing-card>
+    <closing-card label="Homework C">First artifact committed: a markdown file with your initial project questions. AI-assisted is fine — show the prompt you used.</closing-card>
+  </slide-closing>
+</div>
+
+<script src="../deck.config.js"></script>
+<script src="../deck.js"></script>

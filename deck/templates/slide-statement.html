@@ -1,0 +1,37 @@
+<title>Template — slide-statement</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300;0,400;0,600;0,700;0,800;1,400&display=swap">
+<link rel="stylesheet" href="../styles.css">
+
+<!--
+  ┌─────────────────────────────────────────────────────────┐
+  │ slide-statement                                         │
+  │ A single important quote or thesis. Black background.   │
+  │ Use sparingly — one per conceptual block at most.       │
+  ├─────────────────────────────────────────────────────────┤
+  │ Attributes                                              │
+  │   label    eyebrow identifying the section              │
+  │   source   attribution line at the bottom               │
+  │                                                         │
+  │ Slots                                                   │
+  │   quote    the blockquote text                          │
+  │            use <span class="light"> for thin-weight     │
+  │            phrases within the statement                 │
+  │                                                         │
+  │ Keep the quote under ~30 words for legibility at        │
+  │ presentation scale.                                     │
+  └─────────────────────────────────────────────────────────┘
+-->
+
+<div class="deck">
+  <slide-statement label="03 — AI and Design" source="Course premise">
+    <span slot="quote">
+      For decades, design and development lived on opposite sides of a hard line.
+      <span class="light">Generative AI dissolved that barrier — not gradually, but all at once.</span>
+    </span>
+  </slide-statement>
+</div>
+
+<script src="../deck.config.js"></script>
+<script src="../deck.js"></script>

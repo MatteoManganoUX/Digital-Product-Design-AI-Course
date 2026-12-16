@@ -1,0 +1,455 @@
+<meta charset="utf-8">
+<title>Lesson 01 — Introduction</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300;0,400;0,600;0,700;0,800;1,400&display=swap">
+<link rel="stylesheet" href="styles.css">
+<script src="deck.config.js"></script>
+
+<div class="deck">
+
+  <!-- 01 · COVER ──────────────────────────────────────────── -->
+  <slide-cover
+    lesson="Lesson 01"
+    bottom-text="Introduction — Course structure, workflow &amp; project setup">
+    <span slot="headline">
+      <span class="light">Digital Product Design</span>
+      in the AI Era
+    </span>
+  </slide-cover>
+
+  <!-- 02 · WHY ────────────────────────────────────────────── -->
+  <slide-section label="The question">
+    <span slot="title">Why?</span>
+  </slide-section>
+
+  <!-- 03 · THE ANSWER ─────────────────────────────────────── -->
+  <slide-statement label="The answer">
+    <span slot="quote">
+      A designer is no longer as good as their screens — they're as good as the living system they design:
+      <span class="light">data layer over pixel perfect, behaviors over mockups, feedback loops over final files.</span>
+    </span>
+  </slide-statement>
+
+  <!-- 04 · THE TEACHERS ────────────────────────────────────── -->
+  <slide-section label="Your teachers">
+    <span slot="title">
+      <span class="light">Federico</span> Rivera<br>
+      <span class="light">Edoardo</span> Torda<br>
+      <span class="light">Alberto</span> Andreetto
+    </span>
+  </slide-section>
+
+  <!-- 05 · AGENDA ─────────────────────────────────────────── -->
+  <slide-agenda label="Agenda" title="Today.">
+    <ag-item num="01" label="Welcome"           desc="Course structure &amp; project model"></ag-item>
+    <ag-item num="02" label="What is an LLM?"   desc="Token prediction &amp; structural limits"></ag-item>
+    <ag-item num="03" label="AI and Design"     desc="Convergence; what stays human"></ag-item>
+    <ag-item num="04" label="AI Ecosystem"      desc="Local vs cloud, cost, privacy, tool choice"></ag-item>
+    <ag-item num="05–06" label="Connected AI"   desc="MCP, RAG, knowledge bases"></ag-item>
+    <ag-item num="07" label="Method"            desc="Tool independence &amp; personal tools"></ag-item>
+    <ag-item num="08" label="Demonstration"     desc="Research → spec → prototype, live"></ag-item>
+    <ag-item num="09–10" label="Technical setup"  desc="GitHub, IDE, Claude Code, first commit"></ag-item>
+    <ag-item num="11" label="Brief presentation"  desc="Context, scope &amp; design challenges"></ag-item>
+    <ag-item num="12" label="Project framing"   desc="First questions &amp; initial artifact"></ag-item>
+    <ag-item num="" label="Closing"             desc="Homework &amp; next session"></ag-item>
+    <ag-item></ag-item>
+  </slide-agenda>
+
+  <!-- ═══════════════════════════════════════════════════════ -->
+  <!--  BLOCK 01 — WELCOME                                     -->
+  <!-- ═══════════════════════════════════════════════════════ -->
+
+  <!-- 06 · SECTION: WELCOME ───────────────────────────────── -->
+  <slide-section label="Section 01">
+    <span slot="title">Welcome.</span>
+    <span slot="desc">Course structure, end-to-end workflow, and the individual project model. What you will build, how you will build it, and what gets evaluated.</span>
+  </slide-section>
+
+  <!-- 07 · COURSE STRUCTURE ───────────────────────────────── -->
+  <slide-list label="01 — Welcome" columns="2">
+    <span slot="title">How the <span class="light">course works</span></span>
+    <li><strong>11 weekly lessons.</strong> Each covers one stage of the design process — from research ingestion to release. Sessions are not independent lectures; they build a continuous method.</li>
+    <li><strong>One individual project.</strong> You choose a brief today and work on it for the entire course. Every deliverable connects to the same project.</li>
+    <li><strong>Show, then do.</strong> Each session introduces a concept, demonstrates it live, then assigns a task you submit before the next session.</li>
+    <li><strong>Everything lives in a repository.</strong> Deliverables are files, not slides. Traceable from first commit to last — that traceability is part of the grade.</li>
+    <li><strong>Feedback is on the artifact.</strong> Not on what you intended. Not on your effort. On what you shipped.</li>
+  </slide-list>
+
+  <!-- 08 · PROJECT MODEL ──────────────────────────────────── -->
+  <slide-split label="01 — Welcome">
+    <span slot="left-title">
+      One brief.
+      <span class="light">Eleven sessions.</span>
+      One repository.
+    </span>
+    <kv-row key="The brief">A real product design problem — tool, service, or information system. You present three sentences on it today: user, problem, why it matters.</kv-row>
+    <kv-row key="The artifact">At each milestone: a working file in your repository. Research data, a specification, a prototype. Not a description of one — the thing itself.</kv-row>
+    <kv-row key="Traceability">Every design decision links to a spec clause. Every spec clause links to a research finding. The chain must be unbroken from raw input to shipped output.</kv-row>
+    <kv-row key="Evaluation">Consistency of method across the 11 sessions. The grade reflects whether you applied the process — not whether the product is commercially viable.</kv-row>
+  </slide-split>
+
+  <!-- ═══════════════════════════════════════════════════════ -->
+  <!--  BLOCK 02 — WHAT IS AN LLM?                             -->
+  <!-- ═══════════════════════════════════════════════════════ -->
+
+  <!-- 09 · SECTION: LLM ───────────────────────────────────── -->
+  <slide-section variant="light" label="Section 02">
+    <span slot="title">What is <span class="light">an LLM?</span></span>
+    <span slot="desc">Token prediction, context limits, temperature, hallucination — the mechanics that determine when these tools work and when they fail. The goal is a shared vocabulary to talk about the tools precisely: not a computer science lecture, but a designer's working model.</span>
+  </slide-section>
+
+  <!-- 10 · HOW AN LLM WORKS ───────────────────────────────── -->
+  <slide-split label="02 — What is an LLM?">
+    <span slot="left-title">
+      A machine that predicts
+      <span class="light">the next word.</span>
+      Very well.
+    </span>
+    <kv-row key="Training">Trained on hundreds of billions of words from the web, books, and code. The task: predict the next token given all previous ones. Repeated billions of times until the weights stabilise.</kv-row>
+    <kv-row key="Token">Not a word — a word piece. "skateboard" → "skate" + "board". Average token ≈ 4 characters. <strong>100,000 words ≈ 130,000 tokens.</strong></kv-row>
+    <kv-row key="Context window">The model can only see a fixed-length window of text. Claude: ~200K tokens. GPT-4o: 128K. Outside that window: nothing exists, no exceptions.</kv-row>
+    <kv-row key="Temperature">A dial that controls output randomness. 0 = deterministic, repetitive. 1 = creative, unreliable. Most production use: 0.3–0.7. Code generation: closer to 0.</kv-row>
+  </slide-split>
+
+  <!-- 11 · PRE-TRAINED, NOT LEARNING ───────────────────── -->
+  <slide-split label="02 — What is an LLM?">
+    <span slot="left-title">
+      Trained once.
+      <span class="light">Frozen forever.</span>
+    </span>
+    <kv-row key="Pre-trained">All training happened <strong>before release</strong> — a single, massive, expensive pass over hundreds of billions of words. What you use today is the finished artifact of that process, not a system still studying.</kv-row>
+    <kv-row key="Frozen">The weights — the billions of numbers that encode everything the model knows — were <strong>locked at release</strong>. Every answer you get is computed from exactly that snapshot, unchanged.</kv-row>
+    <kv-row key="No learning">The model <strong>does not learn from use.</strong> Conversations, feedback, corrections — none of it changes the weights. After release it cannot absorb anything new: it can only use what it already knew when it shipped.</kv-row>
+    <kv-row key="Updates">New knowledge requires a <strong>new release</strong> — a new training run, a new snapshot. When a model "knows" something recent, it is because someone retrained and re-released it, not because it studied.</kv-row>
+  </slide-split>
+
+  <!-- 12 · LLM LIMITS ─────────────────────────────────────── -->
+  <slide-split label="02 — What is an LLM?">
+    <span slot="left-title">
+      Confidently
+      <span class="light">wrong</span>
+      is a feature,
+      not a bug.
+    </span>
+    <kv-row key="Hallucination">The model <strong>always generates</strong> a plausible completion. It has no mechanism to say "I don't know." It fills every gap with what's statistically probable — even when that's false.</kv-row>
+    <kv-row key="No memory">Each conversation starts from zero. What you told the model last week does not exist. Persistent "memory" is an illusion constructed by injecting prior context into the prompt.</kv-row>
+    <kv-row key="No world model">It predicts text about physics. It does not understand physics. There is no internal model of reality — only patterns in compressed text. The distinction matters when facts matter.</kv-row>
+    <kv-row key="For design">Use it for language tasks: structuring, drafting, reformatting, synthesising. <strong>Verify every factual claim.</strong> Read every code output before you run it.</kv-row>
+  </slide-split>
+
+  <!-- ═══════════════════════════════════════════════════════ -->
+  <!--  BLOCK 03 — AI AND DESIGN                               -->
+  <!-- ═══════════════════════════════════════════════════════ -->
+
+  <!-- 13 · SECTION: AI + DESIGN ───────────────────────────── -->
+  <slide-section label="Section 03">
+    <span slot="title">AI and <span class="light">Design.</span></span>
+    <span slot="desc">The design–development boundary has collapsed. What that means for practice, for specialisation, and for what remains irreducibly human in the work.</span>
+  </slide-section>
+
+  <!-- 14 · STATEMENT: CONVERGENCE ─────────────────────────── -->
+  <slide-statement label="03 — AI and Design" source="Course premise">
+    <span slot="quote">
+      For decades, design and development lived on opposite sides of a hard line.
+      <span class="light">Generative AI dissolved that barrier — not gradually, but all at once.</span>
+    </span>
+  </slide-statement>
+
+  <!-- 15 · WHAT REMAINS HUMAN ─────────────────────────────── -->
+  <slide-flow label="03 — AI and Design">
+    <span slot="title">What remains <span class="light">human.</span></span>
+    <flow-step num="01" name="User knowledge" label="Empathy">The model has never met your user. The cultural, emotional and contextual knowledge that makes a design work is yours to bring.</flow-step>
+    <flow-step num="02" name="Taste" label="Judgment">Whether a solution is right — not just plausible — is a sensibility not encoded in training data. It cannot be prompted into existence.</flow-step>
+    <flow-step num="03" name="Research" label="The field">Interviews, observation, usability testing. AI can synthesise what you collected. It cannot collect it. There is no substitute for the field.</flow-step>
+    <flow-step num="04" name="Ethics" label="Accountability">AI reproduces patterns. It does not recognise when a pattern causes harm. That responsibility does not transfer to the tool — it stays with the designer.</flow-step>
+    <flow-step num="05" name="The question" label="Framing">Knowing what problem to solve, for whom, under which constraints — that is design work. AI answers questions. It does not ask them.</flow-step>
+  </slide-flow>
+
+  <!-- ═══════════════════════════════════════════════════════ -->
+  <!--  BLOCK 04 — AI ECOSYSTEM                                -->
+  <!-- ═══════════════════════════════════════════════════════ -->
+
+  <!-- 16 · SECTION: AI ECOSYSTEM ──────────────────────────── -->
+  <slide-burst label="Section 04">
+    <span slot="title"><span class="light">AI</span>Ecosystem.</span>
+    <span slot="desc">Local vs cloud, privacy trade-offs, cost structures, and how to choose the right model for the right task. Not all AI is the same tool.</span>
+  </slide-burst>
+
+  <!-- 17 · WHAT YOU PAY FOR ───────────────────────────────── -->
+  <slide-list label="04 — AI Ecosystem" columns="2">
+    <span slot="title">What you're <span class="light">actually buying.</span></span>
+    <li><strong>LLM — the engine.</strong> The model itself. You never buy one: you get access — through a metered API, or a flat monthly subscription.</li>
+    <li><strong>Token — the meter.</strong> The unit API usage is billed in. You pay for exactly what you consume — the opposite of a flat rate.</li>
+    <li><strong>Coding agent — the worker.</strong> A separate product built on an LLM: plans, edits files, runs commands, commits. A chat subscription does not automatically include one.</li>
+    <li><strong>Subscription — the bundle.</strong> A flat monthly fee. What is inside varies vendor by vendor — always check what a plan includes.</li>
+    <li><strong>What's included where.</strong> ChatGPT: Codex not included. Perplexity: no coding agent. OpenCode Go: coding agent with flat rate included. Claude: both LLM and coding agent in the subscription.</li>
+  </slide-list>
+
+  <!-- 18 · LOCAL VS CLOUD ─────────────────────────────────── -->
+  <slide-split label="04 — AI Ecosystem">
+    <span slot="left-title">
+      <span class="light">Local</span>
+      vs Cloud.
+    </span>
+    <kv-row key="Local">Ollama, LM Studio. Models run on your GPU. Data never leaves the machine. Free after setup. Typical hardware (16GB MacBook): 7B–13B parameter models run comfortably.</kv-row>
+    <kv-row key="Cloud">Claude (Anthropic), GPT-4o (OpenAI), Gemini (Google). Hosted APIs. Significantly more capable. Data sent to the provider. Pay-per-token: ~$0.003 / 1K tokens for Claude Sonnet.</kv-row>
+    <kv-row key="Cost">Typical design session with Claude: $0.05–$0.80 depending on context length. Estimated monthly budget for this course: €15–25. Most single interactions are sub-cent.</kv-row>
+    <kv-row key="When to go local">Client under NDA. Medical or financial data. Offline work. Experimentation where privacy matters more than capability. Everything else: use cloud.</kv-row>
+  </slide-split>
+
+  <!-- 19 · TOOL CHOICE ────────────────────────────────────── -->
+  <slide-list label="04 — AI Ecosystem" columns="2">
+    <span slot="title">Choosing the <span class="light">right tool</span></span>
+    <li><strong>Claude (Anthropic).</strong> Structured reasoning, long documents, agentic code generation. Primary tool for this course. Best for specs and complex multi-step tasks.</li>
+    <li><strong>GPT-4o (OpenAI).</strong> Strong multimodal capabilities. Good for image-to-code and design screenshot analysis.</li>
+    <li><strong>Gemini (Google).</strong> Extremely long context window (up to 2M tokens). Useful for entire codebases or large document corpora in one pass.</li>
+    <li><strong>Cursor / Copilot.</strong> IDE-native autocomplete and in-file chat. Faster for small, contained edits.</li>
+    <li><strong>Ollama + Llama 3 / Mistral.</strong> Local inference. No internet required. Right for NDA work and private data.</li>
+  </slide-list>
+
+  <!-- ═══════════════════════════════════════════════════════ -->
+  <!--  BLOCK 05–06 — CONNECTED AI                             -->
+  <!-- ═══════════════════════════════════════════════════════ -->
+
+  <!-- 20 · SECTION: CONNECTED AI ──────────────────────────── -->
+  <slide-section label="Section 05 — 06">
+    <span slot="title">Connected <span class="light">AI.</span></span>
+    <span slot="desc">MCP, knowledge bases, RAG, fine-tuning and document stores — how to give a model structured, persistent access to your own material.</span>
+  </slide-section>
+
+  <!-- 21 · MCP ────────────────────────────────────────────── -->
+  <slide-split label="05 — Connected AI">
+    <span slot="left-title">
+      AI that
+      <span class="light">acts on</span>
+      your files.
+    </span>
+    <kv-row key="What">Model Context Protocol — an open standard (Anthropic, 2024) that lets AI connect to external tools and data sources. Think of it as USB for AI integrations.</kv-row>
+    <kv-row key="How">An MCP server exposes tools: read file, write file, query database, run command. The model calls those tools mid-conversation. Figma, GitHub, Notion, your terminal — all can be MCP servers.</kv-row>
+    <kv-row key="Why">Without MCP, AI talks <em>about</em> your files. With MCP, it <strong>operates on</strong> them — reads your spec, writes the component, commits the change, opens a PR. In one session.</kv-row>
+    <kv-row key="In this course">We use Claude Code with MCP connected to your repository. Every AI-generated change is committed, reviewed, and traceable. No black boxes, no undocumented changes.</kv-row>
+  </slide-split>
+
+  <!-- 22 · RAG + KNOWLEDGE BASES ──────────────────────────── -->
+  <slide-3col variant="dark" label="05 — 06 — Connected AI">
+    <span slot="title">Giving AI <span class="light">your knowledge.</span></span>
+    <col-item tag="RAG">
+      <h3>Retrieval-Augmented Generation</h3>
+      <p>Relevant chunks of your documents are retrieved at query time and injected into the prompt. The model answers using your material — not just training data. Cheap, updatable, no retraining.</p>
+    </col-item>
+    <col-item tag="Fine-tuning">
+      <h3>Training on your domain</h3>
+      <p>The base model is retrained on your dataset — absorbing vocabulary, tone, and format permanently. Expensive, requires clean data, and goes stale. Use for style and structure, not for live facts.</p>
+    </col-item>
+    <col-item tag="Document store">
+      <h3>Structured external memory</h3>
+      <p>Markdown files, a wiki, Notion pages — knowledge outside the model that AI is pointed at during each session. The simplest, most maintainable option for a design team. The approach used in this course.</p>
+    </col-item>
+  </slide-3col>
+
+  <!-- ═══════════════════════════════════════════════════════ -->
+  <!--  BLOCK 07 — METHOD                                      -->
+  <!-- ═══════════════════════════════════════════════════════ -->
+
+  <!-- 23 · SECTION: METHOD ────────────────────────────────── -->
+  <slide-section variant="light" label="Section 07">
+    <span slot="title">Method.</span>
+    <span slot="desc">Tool independence, deliberate tool choice, and building personal tools. A method tied to a specific product has an expiration date written in from day one.</span>
+    <span slot="desc-right">Spec Driven Design: a process where every artifact is traceable — without interruption — from raw research note to shipped component.</span>
+  </slide-section>
+
+  <!-- 24 · FOUR PRINCIPLES ────────────────────────────────── -->
+  <slide-manifesto label="07 — Method">
+    <mn-item num="I"   title="The method is agnostic. The tool choice is not.">A method describes what goes in and what must come out at each stage — not which tool makes it happen. Atomic Design survived Sketch → Figma → AI for exactly this reason.</mn-item>
+    <mn-item num="II"  title="Every artifact must be traceable.">Research data doesn't have to be interpreted once and abandoned. It can be progressively transformed — staying traceable from a raw interview to a shipped component.</mn-item>
+    <mn-item num="III" title="Different stages need different capabilities.">A model built for deep document reasoning is not the right choice for generating visual assets. Using the wrong tool out of habit is a design decision — a bad one.</mn-item>
+    <mn-item num="IV"  title="You can now build your own tools.">Until recently, building a custom work tool required skills most designers didn't have time to acquire. A clear understanding of your own process is now enough to start.</mn-item>
+  </slide-manifesto>
+
+  <!-- 25 · HOW THIS DECK WAS MADE ──────────────────────────── -->
+  <slide-split label="07 — Method">
+    <span slot="left-title">
+      One deck.
+      <span class="light">Two laptops.</span>
+    </span>
+    <kv-row key="Laptop A">Zed + OpenCode Go. One editor, one coding agent — slides written, styled and committed from this machine.</kv-row>
+    <kv-row key="Laptop B">Orbital + Claude Code. A different editor, a different agent — the same work, the same quality, on the other machine.</kv-row>
+    <kv-row key="Repo">One repository, one commit history. Every change — from either laptop — lands in the same files, reviewable in the same diff.</kv-row>
+    <kv-row key="Rules">Same guidelines for both machines: the design system — tokens, templates, component rules — governs every slide, regardless of who or what made it.</kv-row>
+    <kv-row key="Point"><strong>Tool independence, proven in practice.</strong> You cannot tell from the slides which machine made which one. The method — not the tool — produced the result.</kv-row>
+  </slide-split>
+
+  <!-- ═══════════════════════════════════════════════════════ -->
+  <!--  BLOCK 08 — DEMONSTRATION                               -->
+  <!-- ═══════════════════════════════════════════════════════ -->
+
+  <!-- 26 · SECTION: DEMONSTRATION ─────────────────────────── -->
+  <slide-section label="Section 08">
+    <span slot="title">Demo.</span>
+    <span slot="desc">Raw research → insight → specification → prototype. The full workflow, live — with AI at every stage and traceability preserved throughout.</span>
+  </slide-section>
+
+  <!-- 27 · THE DEMO PROJECT ──────────────────────────────── -->
+  <slide-split label="08 — Demonstration">
+    <span slot="left-title">
+      A governance
+      <span class="light">problem.</span>
+      A real POC.
+    </span>
+    <kv-row key="Client">EssilorLuxottica — a multi-brand, multi-region trade-tools lifecycle (Demo Tools, Digital Windows, QR Code), redesigned with real organisational tension baked in.</kv-row>
+    <kv-row key="The brief">"Make hypotheses testable through a working POC and user tests — instead of static mock-ups or theoretical documentation." A direct rejection of the slide deck and the dead Figma frame.</kv-row>
+    <kv-row key="Why a build">To have <strong>something testable</strong> for a very complex platform that otherwise would have been a <strong>nightmare to test</strong> — multi-brand, multi-region, multi-role.</kv-row>
+  </slide-split>
+
+  <!-- 28 · THE DATA LAYER ─────────────────────────────────── -->
+  <slide-list label="08 — Demonstration" columns="2">
+    <span slot="title">The research <span class="light">is the schema.</span></span>
+    <li><strong>As-is journeys.</strong> What happens today, gate by gate — anchored in real cases (Ray-Ban Meta Demo Box), not abstracted diagrams.</li>
+    <li><strong>Numbered pain points.</strong> What is broken, as a referenceable list. Every design decision cites a pain-point number.</li>
+    <li><strong>Stakeholders and RACI.</strong> Who is in the room, and the still-negotiated ownership split — kept explicit.</li>
+    <li><strong>The gate backbone.</strong> The G6→G0 structure the POC is built to test, not invent — plus a four-layer Single Asset Master model.</li>
+    <li><strong>Deep dives.</strong> Five grey areas, five sessions, five honest outcomes. Every open question becomes a real UI state, not a footnote.</li>
+  </slide-list>
+
+  <!-- 29 · FROM WIKI TO POC ─────────────────────────────────── -->
+  <slide-split label="08 — Demonstration">
+    <span slot="left-title">
+      From wiki
+      <span class="light">to working POC.</span>
+    </span>
+    <kv-row key="The wiki">Every document written to be machine-actionable — numbered, cross-linked, citable. The proposal absorbed five rounds of deep-dive evidence with inline <strong>[UPDATED]</strong> provenance: corrections documented, never silently overwritten.</kv-row>
+    <kv-row key="Build rules">poc-design.md, the translation layer: <strong>no backstage</strong> — nothing about the research is visible inside the tool. No feedback widget. Placeholder data must read as real data, consistent across every screen.</kv-row>
+    <kv-row key="The build">A single-file, dependency-free HTML/CSS/JS application. A real state machine — "Save Gate" validates what is actually filled in and says what is missing. An 11-role × 7-gate visibility grid. A portfolio dashboard. Markdown export, zero backend.</kv-row>
+    <kv-row key="Beyond spec">Multi-step project creation, notifications, in-app dialogs — deliberate, disclosed deviations, each traced to a real need the proposal had missed.</kv-row>
+  </slide-split>
+
+  <!-- 30 · THE TESTS ─────────────────────────────────────────── -->
+  <slide-list label="08 — Demonstration" columns="2">
+    <span slot="title">Six testers, <span class="light">two rounds.</span></span>
+    <li><strong>Round 1.</strong> Three real stakeholders — Supply Chain, Procurement — against the built POC. Findings graded by convergence, scoped to concrete fixes.</li>
+    <li><strong>Fixes shipped.</strong> Findings went back into the build in one pass. Code comments cite the finding number at the element they fixed.</li>
+    <li><strong>Round 2.</strong> The three full-visibility roles round 1 was missing. All three asked, independently, for a planned-vs-actual timeline.</li>
+    <li><strong>Contradictions caught.</strong> Round 2 reversed one round-1 fix — kept the behaviour, changed the label.</li>
+    <li><strong>State.</strong> Round 1 fixes: shipped and verified. Round 2 findings: the current backlog.</li>
+  </slide-list>
+
+  <!-- 31 · WHAT IT DEMONSTRATES ──────────────────────────────── -->
+  <slide-statement label="08 — Demonstration" source="What this process demonstrates">
+    <span slot="quote">
+      A Figma prototype tests the architecture and the affordances.
+      <span class="light">A coded prototype also tests all the logic behind them — which is exactly why it is more valuable.</span>
+    </span>
+  </slide-statement>
+
+  <!-- 32 · THE WORKFLOW ────────────────────────────────────── -->
+  <slide-flow label="08 — Demonstration">
+    <span slot="title">Research to prototype <span class="light">in one session.</span></span>
+    <flow-step num="01" name="Research"      label="Input">Raw interview notes, field observations, competitive screenshots. Unstructured source material — preserved as-is.</flow-step>
+    <flow-step num="02" name="Synthesis"     label="Insight">AI-assisted clustering of patterns, tensions, and user needs into a structured markdown document.</flow-step>
+    <flow-step num="03" name="Specification" label="Spec">Context, requirements, constraints, design decisions — machine-readable and reviewed by the designer before any code runs.</flow-step>
+    <flow-step num="04" name="Scaffold"      label="Code">AI reads the spec and generates project structure, component skeletons, and data models. The designer reviews the diff.</flow-step>
+    <flow-step num="05" name="Prototype"     label="Ship">Working, deployable interface. Every component traces to a spec clause, which traces to a research finding. The chain is complete.</flow-step>
+  </slide-flow>
+
+  <!-- ═══════════════════════════════════════════════════════ -->
+  <!--  BLOCK 09–10 — TECHNICAL SETUP                          -->
+  <!-- ═══════════════════════════════════════════════════════ -->
+
+  <!-- 33 · SECTION: TECHNICAL SETUP ───────────────────────── -->
+  <slide-section variant="light" label="Section 09 — 10">
+    <span slot="title">Your <span class="light">environment.</span></span>
+    <span slot="desc">GitHub, IDE, and Claude Code — the three tools that will be open on your screen every session. Required before the next lesson.</span>
+    <span slot="desc-right">Not optional. Deliverables are submitted as commits. If your environment is not set up, you cannot submit — and the deadline does not move.</span>
+  </slide-section>
+
+  <!-- 34 · TOOLS TO INSTALL ───────────────────────────────── -->
+  <slide-3col label="09 — Technical setup">
+    <span slot="title">Three tools, <span class="light">one session.</span></span>
+    <col-item tag="GitHub">
+      <h3>Persistent repository</h3>
+      <p>Create at github.com if you don't have one. Free plan is sufficient. Every deliverable in this course is committed to a repository.</p>
+    </col-item>
+    <col-item tag="Monthly plan">
+      <h3>Coding agent</h3>
+      <p>Claude Code and OpenCode Go: the only two easy ways to have a coding agent on a monthly subscription, without token billing. Install Claude Code via <code style="font-size:.85em;background:rgba(0,0,0,.06);padding:.15em .4em;border-radius:3px">npm i -g @anthropic-ai/claude-code</code>, run <code style="font-size:.85em;background:rgba(0,0,0,.06);padding:.15em .4em;border-radius:3px">claude</code> in your repo and authenticate — or subscribe to OpenCode Go.</p>
+    </col-item>
+    <col-item tag="Editor">
+      <h3>Your IDE</h3>
+      <p>VS Code or Cursor — either works. Cursor has AI built in; VS Code with the Claude Code extension is equivalent. Also valid: Zed and Antigravity, newer AI-native editors. Pick one, install it today.</p>
+    </col-item>
+  </slide-3col>
+
+  <!-- 35 · FIRST COMMIT ───────────────────────────────────── -->
+  <slide-split label="10 — Technical setup">
+    <span slot="left-title">
+      Every change
+      <span class="light">is a commit.</span>
+    </span>
+    <kv-row key="README">Start here. One paragraph: what the project is, who the user is, what problem it addresses. AI can help draft it — your words, your brief.</kv-row>
+    <kv-row key="Structure">Create four folders: <code style="font-size:.85em">/research</code> &nbsp;<code style="font-size:.85em">/specs</code> &nbsp;<code style="font-size:.85em">/design</code> &nbsp;<code style="font-size:.85em">/src</code>. Empty folders committed with a <code style="font-size:.85em">.gitkeep</code>. That structure is a decision — document it.</kv-row>
+    <kv-row key="First AI change">Open Claude Code. Ask it to generate a project questions document from your brief. Review the output line by line. Edit what is wrong. Commit the diff with a message that describes what changed and why.</kv-row>
+    <kv-row key="Proof of setup">Your commit history is the proof. Push to GitHub. Share the repository URL in class. The first commit timestamp counts.</kv-row>
+  </slide-split>
+
+  <!-- ═══════════════════════════════════════════════════════ -->
+  <!--  BLOCK 11 — BRIEF PRESENTATION + SELECTION              -->
+  <!-- ═══════════════════════════════════════════════════════ -->
+
+  <!-- 36 · SECTION: BRIEFS ────────────────────────────────── -->
+  <slide-section label="Section 11">
+    <span slot="title">Two <span class="light">briefs.</span></span>
+    <span slot="desc">Two real product design challenges, each scoped to be completable within the course arc. The briefs are presented live — you select one today and work on it for the rest of the course.</span>
+  </slide-section>
+
+  <!-- 37 · BRIEF SELECTION ────────────────────────────────── -->
+  <slide-3col label="11 — Brief selection">
+    <span slot="title">Choose <span class="light">deliberately.</span></span>
+    <col-item tag="Train — Mobility">
+      <h3>Brief 1 — Redesigning the commute</h3>
+      <p>Design a feature that improves one specific moment of the daily commute within an existing transport service: waiting at the station, planning a trip, recovering from a delay, choosing between modes, or the first/last mile. Delays, overcrowding and scattered information make commuting repetitive and high-friction — AI can reduce uncertainty and make transit feel predictable.</p>
+    </col-item>
+    <col-item tag="Cart — Retail">
+      <h3>Brief 2 — Redesigning grocery delivery</h3>
+      <p>Design a feature that improves the online grocery delivery experience of a supermarket chain such as Esselunga — not restaurant food delivery. The basket is big, weekly and perishable: substitutions when items are unavailable, delivery windows, freshness, recurring purchases. Pick one moment: building the basket, handling substitutions, or receiving the order.</p>
+    </col-item>
+    <col-item tag="How to choose">
+      <h3>Work on what interests you</h3>
+      <p>Genuine interest produces better design decisions and more honest feedback loops. You will spend ten weeks with this problem. Pick something you want to understand deeply.</p>
+    </col-item>
+  </slide-3col>
+
+  <!-- ═══════════════════════════════════════════════════════ -->
+  <!--  BLOCK 12 — PROJECT FRAMING                              -->
+  <!-- ═══════════════════════════════════════════════════════ -->
+
+  <!-- 38 · SECTION: PROJECT FRAMING ───────────────────────── -->
+  <slide-section label="Section 12">
+    <span slot="title">First <span class="light">questions.</span></span>
+    <span slot="desc">Before any solution. Before any wireframe. Before any AI prompt. A design project starts by framing the problem with precision.</span>
+  </slide-section>
+
+  <!-- 39 · FRAMING QUESTIONS ──────────────────────────────── -->
+  <slide-split label="12 — Project framing">
+    <span slot="left-title">
+      Before the answer:
+      <span class="light">the question.</span>
+    </span>
+    <kv-row key="Who">Who is the actual user? Not a persona archetype — a specific role, context, and constraint. The more specific the answer, the more useful the research that follows.</kv-row>
+    <kv-row key="What">What problem exists in their day? Not a feature request — a friction, a gap, a contradiction you can observe or hypothesise from evidence.</kv-row>
+    <kv-row key="Why now">Why does this problem persist? What has prevented existing tools from solving it? Answering this question defines the actual design challenge.</kv-row>
+    <kv-row key="What success">What does a successful outcome look like at the end of this course? One specific use-case scenario, described in one precise sentence.</kv-row>
+  </slide-split>
+
+  <!-- 46 · CLOSING ────────────────────────────────────────── -->
+  <slide-closing eyebrow="Digital Product Design in the AI Era — Lesson 01">
+    <span slot="title">Before <span class="light">next session.</span></span>
+    <closing-card label="Homework A">GitHub account, VS Code or Cursor, and Claude Code installed and authenticated. Repository created, cloned locally, first commit pushed. Share the repo URL.</closing-card>
+    <closing-card label="Homework B">Brief chosen. Write exactly three sentences: who the user is, what the core problem is, and why this problem interests you. Committed as <code style="font-size:.85em">brief.md</code> in your repository.</closing-card>
+    <closing-card label="Homework C">First artifact: a markdown file with your initial project questions, generated with AI assistance. Include the prompt you used. Commit the file and the prompt side by side.</closing-card>
+  </slide-closing>
+
+</div><!-- /deck -->
+
+<script src="deck.config.js"></script>
+<script src="deck.js"></script>
