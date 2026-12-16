@@ -8,7 +8,7 @@ Everything is plain text or plain web: markdown, HTML, CSS and JavaScript. No fr
 
 ## Start here
 
-- **The wiki:** open `wiki/index.html` in a browser. Every lesson has a page with what it covers, the schedule, the homework, example prompts and a reading list.
+- **The wiki:** online at [alberto-andreetto.github.io/Digital-Product-Design-AI-Course](https://alberto-andreetto.github.io/Digital-Product-Design-AI-Course/), or open `wiki/index.html` in a browser. Every lesson has a page with what it covers, the schedule, the homework, example prompts and a reading list.
 - **The slides:** open any `deck/lesson-NN.html` in a browser. Navigate with the arrow keys. PDF versions are in `deck/pdf/`.
 - **The method:** read `lessons/course-design-with-ai.md`, then one chapter per phase in `lessons/`.
 - **The skills:** run your own project with the method, guided by Claude, phase by phase. See [Design a project with the skills](#design-a-project-with-the-skills).
@@ -148,7 +148,9 @@ Each deck from lesson 04 on started as a specification (`lesson-NN.spec.md`): th
 
 ## Publishing the wiki
 
-`wiki/dist/` is self-contained. Upload its contents to any static host, such as GitHub Pages or Netlify. See `wiki/dist/README.md`.
+The wiki is published with GitHub Pages straight from `main`: every push updates [the site](https://alberto-andreetto.github.io/Digital-Product-Design-AI-Course/). The root `index.html` sends visitors to `wiki/`, and `.nojekyll` makes GitHub serve the files as they are.
+
+To host it elsewhere, `wiki/dist/` is a self-contained copy: upload its contents to any static host, such as Netlify. See `wiki/dist/README.md`. Keep it in sync with `wiki/` when you change the wiki.
 
 ## Credits
 
