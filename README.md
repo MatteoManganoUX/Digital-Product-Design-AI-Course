@@ -49,6 +49,7 @@ deck/             the slides
   DECK-SYSTEM.md  how the slide system works
 skills/           Claude skills that guide a project through the method, one per phase
 .claude/skills    a link to skills/, so Claude Code finds them in this repo
+.claude-plugin/   makes the repo installable as a Claude Code plugin
 wiki/             the course website
   examples/       example prompts and research files, per lesson
   dist/           a ready-to-upload copy of the website
@@ -93,9 +94,20 @@ Some steps happen away from the computer: the interviews in Ingestion and the us
 
 ### Use them in a separate project
 
-Your design project should live in its own folder, not inside this repository. Copy the skills where Claude Code can find them:
+Your design project should live in its own folder, not inside this repository.
 
-- **For all your projects** (recommended) — install them once in your user folder:
+**Install as a plugin** (recommended). In Claude Code, run:
+
+```
+/plugin marketplace add alberto-andreetto/Digital-Product-Design-AI-Course
+/plugin install spec-driven-design@digital-product-design-ai-course
+```
+
+The skills are then available in every project. To get new versions, run `/plugin marketplace update digital-product-design-ai-course`.
+
+**Or copy the folders** where Claude Code can find them:
+
+- **For all your projects** — install them once in your user folder:
 
   ```bash
   git clone https://github.com/alberto-andreetto/Digital-Product-Design-AI-Course.git
@@ -110,13 +122,15 @@ Your design project should live in its own folder, not inside this repository. C
   cp -R Digital-Product-Design-AI-Course/skills/* my-project/.claude/skills/
   ```
 
-Then open Claude Code in your project folder and describe what you want to design. To update the skills later, pull this repository and copy them again.
+To update copied skills, pull this repository and copy them again.
+
+Then open Claude Code in your project folder and describe what you want to design.
 
 On Windows, copy the folders the same way (for example with File Explorer) into `%USERPROFILE%\.claude\skills`. The `.claude/skills` link inside this repository may not work there, so copy rather than rely on it.
 
 ### Use them in the Claude app
 
-Each skill is uploaded as its own zip file, with the skill folder at the top level of the zip:
+Each skill is uploaded as its own zip file. Download the eleven zips from the [latest release](https://github.com/alberto-andreetto/Digital-Product-Design-AI-Course/releases/latest), or build them yourself, with the skill folder at the top level of each zip:
 
 ```bash
 cd skills

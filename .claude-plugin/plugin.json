@@ -1,0 +1,11 @@
+{
+  "name": "spec-driven-design",
+  "version": "1.0.0",
+  "description": "Guides a complete digital product design project with the Spec Driven Design method, phase by phase, with an approval gate after each phase. Start with design-project.",
+  "author": {
+    "name": "Alberto Andreetto, Edoardo Torda, Federico Rivera",
+    "url": "https://github.com/alberto-andreetto"
+  },
+  "homepage": "https://github.com/alberto-andreetto/Digital-Product-Design-AI-Course",
+  "license": "CC-BY-NC-4.0"
+}

@@ -1,0 +1,17 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "digital-product-design-ai-course",
+  "description": "The skills of the course Digital Product Design in the AI Era.",
+  "owner": {
+    "name": "Alberto Andreetto",
+    "url": "https://github.com/alberto-andreetto"
+  },
+  "plugins": [
+    {
+      "name": "spec-driven-design",
+      "description": "Eleven skills that run a design project with Spec Driven Design, from research to release.",
+      "source": "./",
+      "category": "design"
+    }
+  ]
+}
