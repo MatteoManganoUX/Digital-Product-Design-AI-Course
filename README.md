@@ -98,16 +98,16 @@ Your design project should live in its own folder, not inside this repository. C
 - **For all your projects** (recommended) — install them once in your user folder:
 
   ```bash
-  git clone https://github.com/alberto-andreetto/digital-product-design-in-the-ai-era.git digital-product-design-in-the-ai-era
+  git clone https://github.com/alberto-andreetto/Digital-Product-Design-AI-Course.git
   mkdir -p ~/.claude/skills
-  cp -R digital-product-design-in-the-ai-era/skills/* ~/.claude/skills/
+  cp -R Digital-Product-Design-AI-Course/skills/* ~/.claude/skills/
   ```
 
 - **For one project only** — copy them into that project, so anyone who opens it gets them too:
 
   ```bash
   mkdir -p my-project/.claude/skills
-  cp -R digital-product-design-in-the-ai-era/skills/* my-project/.claude/skills/
+  cp -R Digital-Product-Design-AI-Course/skills/* my-project/.claude/skills/
   ```
 
 Then open Claude Code in your project folder and describe what you want to design. To update the skills later, pull this repository and copy them again.
