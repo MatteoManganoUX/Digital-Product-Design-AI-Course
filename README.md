@@ -98,7 +98,7 @@ Your design project should live in its own folder, not inside this repository. C
 - **For all your projects** (recommended) — install them once in your user folder:
 
   ```bash
-  git clone <this repository's URL> digital-product-design-in-the-ai-era
+  git clone https://github.com/alberto-andreetto/digital-product-design-in-the-ai-era.git digital-product-design-in-the-ai-era
   mkdir -p ~/.claude/skills
   cp -R digital-product-design-in-the-ai-era/skills/* ~/.claude/skills/
   ```
