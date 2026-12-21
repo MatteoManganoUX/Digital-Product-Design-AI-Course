@@ -1,63 +1,63 @@
 ---
-title: "Notes — Session 00 · Onboarding"
+title: "Note — Sessione 00 · Onboarding"
 date: 2026-12-21
 session_date: 2026-09-29
 activity: lesson-notes
-source: "Live recording of the onboarding call (Google Meet, 29/09/2026, about 42 minutes), transcribed locally; the transcript is not published"
+source: "Registrazione della call di onboarding (Google Meet, 29/09/2026, circa 42 minuti), trascritta in locale; la trascrizione non è pubblicata"
 author: "Matteo Mangano"
 channel: course
-tags: [notes, onboarding, logistics]
+tags: [note, onboarding, logistica]
 status: draft
 related: [../wiki/info.html]
 ---
 
-# Session 00 · Onboarding
+# Sessione 00 · Onboarding
 
-An online call before the course started, run by the Talent Garden course team. Goal: give the practical information so that the first Saturday in class could go straight to teaching. No course content: logistics, tools and rules.
+Una call online prima dell'inizio del corso, condotta dal team corsi di Talent Garden. Obiettivo: dare tutte le informazioni pratiche, così che il primo sabato in aula si potesse partire subito con la didattica. Niente contenuti del corso: logistica, strumenti e regole.
 
-*Notes in our own words from the recording. Classmates' names and questions are left out.*
+*Note scritte con parole nostre dalla registrazione. Nomi e domande dei compagni sono esclusi.*
 
-## Talent Garden in short
+## Talent Garden in breve
 
-- Founded in 2011 to bring together digital professionals and companies. Three areas today: **campuses** (Milan, Rome, Turin, Barcelona and other countries), **corporate transformation** (helping companies through the digital and AI transition), and the **academy** (training), now the largest.
-- Many courses have been redesigned around AI; this course is presented as one of the newest in the offer.
-- How they teach: real or realistic challenges, theory plus practice, teachers who are **working professionals**, and a community (campuses, Slack) to grow your network.
+- Nata nel 2011 per far incontrare e collaborare professionisti e aziende del digitale. Oggi tre aree: i **campus** (Milano, Roma, Torino, Barcellona e altri paesi), la **corporate transformation** (accompagnare le aziende nella transizione digitale e verso l'AI) e l'**academy** (la formazione), oggi l'area più grande.
+- Molti corsi sono stati riprogettati intorno all'AI; questo è presentato come uno dei più nuovi dell'offerta.
+- Come insegnano: sfide reali o realistiche, teoria più pratica, docenti che sono **professionisti in attività**, e una community (campus, Slack) per allargare la propria rete.
 
-## The format
+## Il formato
 
-| What | When and where |
+| Cosa | Quando e dove |
 |---|---|
-| Kick-off day | Saturday 03/10/2026, Talent Garden Calabiana campus (Milan, Porta Romana area), 10:00–17:00. Interactive workshop; bring your laptop. |
-| Lessons | Mondays, 18:30–21:30, live on **Zoom** |
-| Personal project | Developed alongside the lessons, with **one-to-one tutoring** online: slots offered on Wednesday evenings and at other times, booked individually |
-| Final day | Saturday 19/12/2026, Calabiana campus: project presentations |
+| Giornata di avvio | Sabato 03/10/2026, campus Talent Garden Calabiana (Milano, zona Porta Romana), 10:00–17:00. Workshop interattivo; portare il computer. |
+| Lezioni | Il lunedì, 18:30–21:30, dal vivo su **Zoom** |
+| Progetto personale | Sviluppato in parallelo alle lezioni, con **tutoring individuale** online: slot il mercoledì sera e in altri orari, prenotati singolarmente |
+| Giornata finale | Sabato 19/12/2026, campus Calabiana: presentazione dei progetti |
 
-- The faculty is entirely from the design studio **Sketchin**: the teachers seen most often lead the lessons, the mentors follow the projects. Everyone from the same studio, so the design method stays consistent.
-- A classmate holds the scholarship and helps with organisation (materials, attendance); a channel for class-wide questions. The course team can always be contacted directly on Slack or by email.
+- I docenti vengono tutti dallo studio di design **Sketchin**: quelli che si vedono più spesso tengono le lezioni, i mentor seguono i progetti. Tutti dallo stesso studio, così il metodo di progettazione resta coerente.
+- Una compagna di corso ha vinto la borsa di studio e aiuta con l'organizzazione (materiali, presenze); è un canale per le domande di tutta la classe. Il team corsi si può sempre contattare direttamente su Slack o via email.
 
-## Tools for the course (organisation, not design)
+## Strumenti del corso (organizzazione, non progettazione)
 
-- **Slack**: the main channel, with a shared **canvas** collecting every link.
-- **Zoom**: live lessons, always live with the teachers. Lessons are **recorded** and the recordings are kept.
-- **Google Drive**: slides, recordings and resources.
-- **Google Calendar**: the source of truth for dates.
-- **Figma**: an account is needed (a free one is fine); the email address is collected to activate **Figma Education**.
-- **Miro**: used in the call for introduction cards (who you are, Figma email, a "superpower"), later shared with the teachers.
+- **Slack**: il canale principale, con un **canvas** condiviso che raccoglie tutti i link.
+- **Zoom**: lezioni dal vivo, sempre con i docenti. Le lezioni vengono **registrate** e le registrazioni restano disponibili.
+- **Google Drive**: slide, registrazioni e risorse.
+- **Google Calendar**: la fonte di verità per le date.
+- **Figma**: serve un account (va bene quello gratuito); l'indirizzo email viene raccolto per attivare **Figma Education**.
+- **Miro**: usato nella call per le schede di presentazione (chi sei, email Figma, un "superpotere"), poi condivise con i docenti.
 
-## Rules and advice
+## Regole e consigli
 
-- **Interact**: lessons are also made by the class; ask questions and bring your own work problems.
-- **Webcam on** in the interactive parts if possible: not required, but it helps the teachers see whether the explanation lands.
-- **Absences up to 30%**. The aim is continuity, not counting minutes; tell the team about any problem. Watching a recording **does not count as attendance**, but it lets you recover the content.
-- **Feedback forms** are sent periodically; feedback is welcome at any time.
-- **Trust the process**: the path was designed with care for a field that has changed completely in the last months.
+- **Interagire**: le lezioni le fa anche la classe; fare domande e portare i propri problemi di lavoro.
+- **Webcam accesa** nelle parti interattive, se possibile: non è obbligatorio, ma aiuta i docenti a capire se la spiegazione arriva.
+- **Assenze fino al 30%**. L'obiettivo è la continuità, non contare i minuti; avvisare il team di qualsiasi problema. Guardare una registrazione **non vale come presenza**, ma permette di recuperare i contenuti.
+- **Form di feedback** inviati periodicamente; i feedback sono benvenuti in qualsiasi momento.
+- **Fidarsi del processo**: il percorso è stato pensato con cura per un settore che negli ultimi mesi è cambiato completamente.
 
-## The final presentation
+## La presentazione finale
 
-- It is **not an exam** and there is **no grade**: it is part of the teaching. Teachers give **feedback**, as the mentors do during the course.
-- Projects will differ in size depending on the time each person could give them.
-- The aim: put into practice what the course teaches and have a project **for your portfolio**.
+- **Non è un esame** e **non c'è un voto**: fa parte della didattica. I docenti danno **feedback**, come fanno i mentor durante il percorso.
+- I progetti avranno dimensioni diverse a seconda del tempo che ognuno ha potuto dedicarci.
+- Lo scopo: mettere in pratica quello che insegna il corso e avere un progetto **da mettere in portfolio**.
 
-## Asked after the call
+## Chiesto alla fine della call
 
-- For people who could not attend the kick-off Saturday in person: the day is meant to be interactive and is not designed to be followed remotely. The team offered a Zoom link to listen in and, where useful, a recording of the more frontal parts; workshop moments are hard to recover from a recording.
+- Per chi non poteva esserci di persona il sabato di avvio: la giornata è pensata per essere interattiva e non per essere seguita a distanza. Il team ha offerto un link Zoom per seguire in ascolto e, dove utile, la registrazione delle parti più frontali; i momenti di workshop sono difficili da recuperare con una registrazione.
