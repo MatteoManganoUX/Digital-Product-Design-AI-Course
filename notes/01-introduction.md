@@ -13,7 +13,7 @@ related: [../wiki/lesson-01.html, ../lessons/00-introduction.md]
 
 # Lezione 01 · Introduction
 
-Docenti: Alberto Andreetto (in aula) ed Edoardo (da remoto). Giornata intera in campus: la mattina i concetti di base sull'AI e il metodo, il pomeriggio un progetto reale mostrato dal vivo, il setup dell'ambiente di lavoro, Git e i brief. La pagina del corso e il capitolo coprono il programma; queste note tengono quello che è stato detto dal vivo: esempi, aneddoti, risposte alle domande, consigli pratici.
+Docenti: Alberto Andreetto (in aula) ed Edoardo Torda (da remoto). Giornata intera in campus: la mattina i concetti di base sull'AI e il metodo, il pomeriggio un progetto reale mostrato dal vivo, il setup dell'ambiente di lavoro, Git e i brief. La pagina del corso e il capitolo coprono il programma; queste note tengono quello che è stato detto dal vivo: esempi, aneddoti, risposte alle domande, consigli pratici.
 
 *Note scritte con parole nostre dalla registrazione. Nomi e domande dei compagni sono esclusi, come i nomi dei clienti citati. Non sono nelle note la pausa, il pranzo e l'ora di assistenza individuale al setup.*
 
